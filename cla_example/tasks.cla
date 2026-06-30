@@ -3,20 +3,7 @@
 #include "shared_vars.h"
 #include "CLAmath.h"
 
-float e0, e1, e2;
-float ur0, ur1, ur2;
-
-float erro;
-float up;
-
-float theta;
-float Iref;
-int cont;
-int n_pico;
-
-
-// extern float a1, a2, b0, b1, b2, ki, kp, Iref;
-
+// Valores para o controlador a 20khz
 #define a1 -1.999733f
 #define a2 1.0f
 
@@ -27,57 +14,67 @@ int n_pico;
 #define kp 40.0f
 #define ki 55850.6f
 
-#define PI 3.1415f
-#define FREQ 60.0f
-#define PASSO 40000.0f
-#define AMP 13.0f
+// Valores de projeto
+// #define PI 3.1415f
+// #define FREQ 60.0f
+// #define PASSO 40000.0f
+#define POT 2000.0f
+#define V_GRID 220.0f
+#define AMP (POT * 1.414213562f / V_GRID)
+
+// Variáveis para referência
 volatile float ampli;
-// #define AMP 13.0f
+float Iref;
+float theta;
+
+// Variáveis para mudar potência
+int cont;
 bool mudou_amp;
 
+// Variáveis para o controlador
+float e0, e1, e2;
+float ur0, ur1, ur2;
+float erro;
+float up;
 
 __interrupt void Cla1Task1()
 {
-    
-    theta += 2.0f * PI * FREQ / PASSO;
-
-    if(theta >= 2.0f * PI)
+    // theta += 2.0f * PI * FREQ / PASSO;
+    theta += 376.9911184f/40.0e3f; 
+    if(theta >= 6.283185f)
     {
-        theta -= 2.0f * PI;
-        cont++;
+        theta -= 6.283185f;
+        cont++; // Para mudar potência
     }
-
-    // Detecta o primeiro pico positivo
-    if((theta >= PI/2.0f && cont > 1))
-    {
-        mudou_amp = true;
-    }
+    // Mudar para 0.5pu
+    if((theta >= 1.570796327f && cont == 2 ))   mudou_amp = true;
     else if (cont<1) mudou_amp = false;
-    if(mudou_amp)
-        Iref = 6.5f * CLAsin(theta);      // 0,5 pu
-    else
-        Iref = 13.0f * CLAsin(theta);     // 1 pu
+    
+    if(mudou_amp) ampli = AMP * 0.5f;      // 0,5 pu
+    else ampli = AMP;     // 1 pu
 
-    erro = Iref - iL;
+    Iref = ampli * CLAsin(theta); // Corrente de referência
 
+    erro = Iref - iL; 
+
+    // Controlador
     up = kp * erro;
 
     e0 = ki * erro;
 
     ur0 = - a1*ur1 - a2*ur2 + b0*e0 + b1*e1 + b2*e2;
 
+    u = up + ur0;
+    u = u + vg; //Feedforward
+    u = u * 0.0025f; // 1/400 do Vdc
+
+    // Atualização das variáveis do controlador
     e2 = e1;
     e1 = e0;
-
     ur2 = ur1;
     ur1 = ur0;
 
-    u = up + ur0;
-    u = u + vg;
-    u = u/400;
-    fResult = CLAsin(theta);
-
-        // protocolSendData(SCIO_BASE, &u, sizeof(float));
-    // }
-
+    // Saturação do u
+    if(u > 0.98f) u = 0.98f;
+    if(u < -0.98f) u = -0.98f;
 }

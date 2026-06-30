@@ -66,334 +66,14 @@ Plecs {
   Schematic {
     Location      [769, 30; 1535, 772]
     ZoomFactor    0.873845
-    SliderPosition [444, 292]
+    SliderPosition [381, 0]
     ShowBrowser   off
     BrowserWidth  100
-    Component {
-      Type          DCVoltageSource
-      Name          "V_dc1"
-      Show          on
-      Position      [60, 160]
-      Direction     down
-      Flipped       on
-      LabelPosition east
-      Parameter {
-        Variable      "V"
-        Value         "Vdc"
-        Show          off
-      }
-    }
-    Component {
-      Type          IgbtWithDiode
-      Name          "IGBTD4"
-      Show          off
-      Position      [160, 125]
-      Direction     up
-      Flipped       off
-      LabelPosition east
-      Parameter {
-        Variable      "s_init"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "thermal"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "Rth"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "T_init"
-        Value         ""
-        Show          off
-      }
-    }
-    Component {
-      Type          IgbtWithDiode
-      Name          "IGBTD5"
-      Show          off
-      Position      [290, 125]
-      Direction     up
-      Flipped       off
-      LabelPosition east
-      Parameter {
-        Variable      "s_init"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "thermal"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "Rth"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "T_init"
-        Value         ""
-        Show          off
-      }
-    }
-    Component {
-      Type          IgbtWithDiode
-      Name          "IGBTD6"
-      Show          off
-      Position      [160, 200]
-      Direction     up
-      Flipped       off
-      LabelPosition east
-      Parameter {
-        Variable      "s_init"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "thermal"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "Rth"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "T_init"
-        Value         ""
-        Show          off
-      }
-    }
-    Component {
-      Type          IgbtWithDiode
-      Name          "IGBTD7"
-      Show          off
-      Position      [290, 200]
-      Direction     up
-      Flipped       off
-      LabelPosition east
-      Parameter {
-        Variable      "s_init"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "thermal"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "Rth"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "T_init"
-        Value         ""
-        Show          off
-      }
-    }
-    Component {
-      Type          From
-      Name          "From4"
-      Show          off
-      Position      [105, 125]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "Tag"
-        Value         "ST1"
-        Show          off
-      }
-      Parameter {
-        Variable      "Visibility"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "NoMatchingCounterpartAction"
-        Value         "1"
-        Show          off
-      }
-    }
-    Component {
-      Type          From
-      Name          "From5"
-      Show          off
-      Position      [105, 200]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "Tag"
-        Value         "ST2"
-        Show          off
-      }
-      Parameter {
-        Variable      "Visibility"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "NoMatchingCounterpartAction"
-        Value         "1"
-        Show          off
-      }
-    }
-    Component {
-      Type          From
-      Name          "From6"
-      Show          off
-      Position      [245, 125]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "Tag"
-        Value         "ST3"
-        Show          off
-      }
-      Parameter {
-        Variable      "Visibility"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "NoMatchingCounterpartAction"
-        Value         "1"
-        Show          off
-      }
-    }
-    Component {
-      Type          From
-      Name          "From7"
-      Show          off
-      Position      [245, 200]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "Tag"
-        Value         "ST4"
-        Show          off
-      }
-      Parameter {
-        Variable      "Visibility"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "NoMatchingCounterpartAction"
-        Value         "1"
-        Show          off
-      }
-    }
-    Component {
-      Type          Voltmeter
-      Name          "Vm2"
-      Show          on
-      Position      [220, 170]
-      Direction     right
-      Flipped       on
-      LabelPosition north
-    }
-    Component {
-      Type          Inductor
-      Name          "L1"
-      Show          off
-      Position      [405, 155]
-      Direction     left
-      Flipped       off
-      LabelPosition north
-      Parameter {
-        Variable      "L"
-        Value         "L"
-        Show          off
-      }
-      Parameter {
-        Variable      "i_init"
-        Value         "0"
-        Show          off
-      }
-    }
-    Component {
-      Type          Resistor
-      Name          "R1"
-      Show          off
-      Position      [460, 155]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "R"
-        Value         "R"
-        Show          off
-      }
-    }
-    Component {
-      Type          Inductor
-      Name          "L2"
-      Show          off
-      Position      [405, 170]
-      Direction     left
-      Flipped       off
-      LabelPosition north
-      Parameter {
-        Variable      "L"
-        Value         "L"
-        Show          off
-      }
-      Parameter {
-        Variable      "i_init"
-        Value         "0"
-        Show          off
-      }
-    }
-    Component {
-      Type          Resistor
-      Name          "R2"
-      Show          off
-      Position      [460, 170]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "R"
-        Value         "R"
-        Show          off
-      }
-    }
-    Component {
-      Type          VoltageSource
-      Name          "V"
-      Show          on
-      Position      [535, 170]
-      Direction     up
-      Flipped       off
-      LabelPosition west
-      Parameter {
-        Variable      "DiscretizationBehavior"
-        Value         "2"
-        Show          off
-      }
-      Parameter {
-        Variable      "StateSpaceInlining"
-        Value         "1"
-        Show          off
-      }
-    }
     Component {
       Type          SineGenerator
       Name          "Sine Wave1"
       Show          off
-      Position      [690, 170]
+      Position      [800, 120]
       Direction     right
       Flipped       on
       LabelPosition south
@@ -427,7 +107,7 @@ Plecs {
       Type          SineGenerator
       Name          "Iref"
       Show          on
-      Position      [90, 605]
+      Position      [60, 640]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -461,7 +141,7 @@ Plecs {
       Type          Goto
       Name          "Goto8"
       Show          off
-      Position      [805, 1030]
+      Position      [370, 320]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -485,7 +165,7 @@ Plecs {
       Type          Goto
       Name          "Goto9"
       Show          off
-      Position      [805, 1050]
+      Position      [370, 340]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -509,7 +189,7 @@ Plecs {
       Type          Goto
       Name          "Goto10"
       Show          off
-      Position      [805, 1070]
+      Position      [370, 360]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -533,7 +213,7 @@ Plecs {
       Type          Goto
       Name          "Goto11"
       Show          off
-      Position      [805, 1090]
+      Position      [370, 380]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -554,121 +234,11 @@ Plecs {
       }
     }
     Component {
-      Type          Voltmeter
-      Name          "Vm1"
-      Show          off
-      Position      [745, 170]
-      Direction     up
-      Flipped       off
-      LabelPosition west
-    }
-    Component {
-      Type          Scope
-      Name          "Scope1"
-      Show          off
-      Position      [235, 500]
-      Direction     down
-      Flipped       off
-      LabelPosition north
-      Location      [0, 27; 1366, 730]
-      State         "AAAA/wAAAAD9AAAAAgAAAAEAAAC0AAACifwCAAAAA/sAAAAQAFoAbwBvA"
-"G0AQQByAGUAYQAAAAAA/////wAAAF4A////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
-"///wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAMAAAAokAAABoAP///wAAAAMAAAVWAAAAc/w"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAAAABVYAAABSAP///wAABVYAAAKkAAAA"
-"BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
-"AAAAA=="
-      SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":165,\"Labels\":[],"
-"\"VisualIdxs\":[]}"
-      PlotPalettes  "AAAAAQAAAAQAAAACAAAAAgAAAAMB//8AAAAA//8AAAH//wAAqqoAAAAAA"
-"f//qqoAAAAAAAAAAAADAv//AAD/////AAAB//8AAAAAAAAAAAL//wAAZmb//wAAAAAAAgAAAAMBAQ"
-"EAAAADAAEAAAAAAgAAAAMAAAABAAAAAwAAAAIAAAADAAAAAwAAAAIAAAABAAAAAgAAAAMBAQEAAAA"
-"DAQEAAAAAAgAAAANAEAAAAAAAAEAcAAAAAAAAQBAAAAAAAAAAAAADQBAAAAAAAABACAAAAAAAAD/w"
-"AAAAAAAAAAAAAgAAAAMBAQEAAAADAQEAAAAAAQAAAAEAAAABAAAAAQL//y7g///MzAAAAAAAAQAAA"
-"AEAAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAAQAAAAFAEAAAAAAAAAAAAAEAAAABAQ=="
-      Axes          "2"
-      TimeRange     "0"
-      ScrollingMode "1"
-      SingleTimeAxis "1"
-      Open          "0"
-      Ts            "-1"
-      SampleLimit   "0"
-      XAxisLabel    "Tempo (s)"
-      ShowLegend    "2"
-      Axis {
-        Name          "Corrente no tempo"
-        AutoScale     1
-        MinValue      0
-        MaxValue      1
-        Signals       {"Corrente Medida", base64 "Q29ycmVudGUgZGUgcmVmZXLDqm5j"
-"aWE="}
-        SignalTypes   [ ]
-        AxisLabel     "Corrente (A)"
-        Untangle      0
-        KeepBaseline  off
-        BaselineValue 0
-      }
-      Axis {
-        Name          base64 "VGVuc8OjbyBkYSByZWRlIG5vIHRlbXBv"
-        AutoScale     1
-        MinValue      0
-        MaxValue      1
-        Signals       {base64 "VGVuc8OjbyBkYSByZWRl"}
-        SignalTypes   [ ]
-        AxisLabel     base64 "VGVuc8OjbyAoVik="
-        Untangle      0
-        KeepBaseline  off
-        BaselineValue 0
-      }
-      Fourier {
-        SingleXAxis       on
-        AxisLabel         "Frequency / Hz"
-        Scaling           0
-        PhaseDisplay      0
-        ShowFourierLegend off
-        Axis {
-          Name          ""
-          AutoScale     1
-          MinValue      0
-          MaxValue      1
-          Signals       {"Corrente Medida", base64 "Q29ycmVudGUgZGUgcmVmZXLDqm"
-"5jaWE="}
-          Untangle      0
-          KeepBaseline  off
-          BaselineValue 0
-        }
-        Axis {
-          Name          ""
-          AutoScale     1
-          MinValue      0
-          MaxValue      1
-          Signals       {base64 "VGVuc8OjbyBkYSByZWRl"}
-          Untangle      0
-          KeepBaseline  off
-          BaselineValue 0
-        }
-      }
-    }
-    Component {
-      Type          SignalMux
-      Name          "Mux4"
-      Show          off
-      Position      [290, 505]
-      Direction     right
-      Flipped       on
-      LabelPosition south
-      Parameter {
-        Variable      "Width"
-        Value         "2"
-        Show          off
-      }
-    }
-    Component {
       Type          Subsystem
       Name          base64 "TMOzZ2ljYSBwYXJhIHRlcgp1bWEgcXVlZGEgZGUgMC41IFBVIA"
 "puYSBwb3TDqm5jaWE="
       Show          on
-      Position      [210, 605]
+      Position      [180, 640]
       Direction     up
       Flipped       on
       LabelPosition south
@@ -1062,7 +632,7 @@ Plecs {
       Name          base64 "TMOzZ2ljYSBwYXJhIHRlcgp1bWEgcXVlZGEgcGFyYSAwLjIgUF"
 "UgbmEgdGVuc8Ojbw=="
       Show          on
-      Position      [640, 270]
+      Position      [800, 185]
       Direction     down
       Flipped       off
       LabelPosition south
@@ -1523,394 +1093,10 @@ Plecs {
       }
     }
     Component {
-      Type          ZeroOrderHold
-      Name          "Zero-Order\nHold"
-      Show          off
-      Position      [790, 360]
-      Direction     down
-      Flipped       off
-      LabelPosition west
-      Parameter {
-        Variable      "Ts"
-        Value         "Tn"
-        Show          off
-      }
-    }
-    Component {
-      Type          ZeroOrderHold
-      Name          "Zero-Order\nHold1"
-      Show          off
-      Position      [350, 245]
-      Direction     down
-      Flipped       off
-      LabelPosition west
-      Parameter {
-        Variable      "Ts"
-        Value         "Tn"
-        Show          off
-      }
-    }
-    Component {
-      Type          CScript
-      Name          "Inversor"
-      Show          on
-      Position      [855, 680]
-      Direction     up
-      Flipped       off
-      LabelPosition north
-      Parameter {
-        Variable      "DialogGeometry"
-        Value         "[108 261 458 320]"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumInputs"
-        Value         "5"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumOutputs"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumContStates"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumDiscStates"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumZCSignals"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "DirectFeedthrough"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "Ts"
-        Value         "Ts"
-        Show          off
-      }
-      Parameter {
-        Variable      "TerminalBasedSampleTimes"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "Parameters"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "LangStandard"
-        Value         "2"
-        Show          off
-      }
-      Parameter {
-        Variable      "GnuExtensions"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "RuntimeCheck"
-        Value         "2"
-        Show          off
-      }
-      Parameter {
-        Variable      "HighlightLevel"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "Declarations"
-        Value         base64 "I2RlZmluZSBTMSBJbnB1dCgwKQojZGVmaW5lIFMyIElucHV0"
-"KDEpCiNkZWZpbmUgUzMgSW5wdXQoMikKI2RlZmluZSBTNCBJbnB1dCgzKQojZGVmaW5lIHZnIEluc"
-"HV0KDQpCiNkZWZpbmUgUEkgMy4xNDE1CgojZGVmaW5lIEZDTEsgMTVlNiAgICAgICAgIC8vIGZyZX"
-"F1w6puY2lhIGRvIGNsb2NrIHBhcmEgZ2VyYcOnw6NvIGRvIFBXTSBkaWdpdGFsCgpkb3VibGUgaUw"
-"7CmRvdWJsZSBpTDA7CmRvdWJsZSB2aW52Owpkb3VibGUgVmRjID0gNDAwOwpkb3VibGUgZm4gPSA2"
-"MDsKZG91YmxlIGZzID0gMjAwMDA7CmRvdWJsZSBMID0gM2UtMzsKZG91YmxlIFhSID0gMzA7IApkb"
-"3VibGUgVHM7CmRvdWJsZSBSOwpkb3VibGUgVG47Cgpkb3VibGUgdTA7CmRvdWJsZSB1MTsKZG91Ym"
-"xlIGExOwpkb3VibGUgYjE7CmRvdWJsZSBiMDsKCmRvdWJsZSBrMTsKZG91YmxlIGsyOw=="
-        Show          off
-      }
-      Parameter {
-        Variable      "StartFcn"
-        Value         "iL = 0.0;\n"
-"iL0 = 0.0;\n"
-"Ts = 1/FCLK;\n"
-"Tn = 1/fs;\n"
-"//R = 2*PI*fn*L/XR;\n"
-"R = 0.018849555;\n"
-"\n"
-"\n"
-"a1 = ((2*L/Ts) - R) / ((2*L/Ts) + R);\n"
-"\n"
-"b0 = 1.0 / ((2*L/Ts) + R);\n"
-"\n"
-"b1 = b0;\n"
-"\n"
-"\n"
-"/* tava usando esse\n"
-"a1 = ((2*L/Ts) - R) / ((2*L/Ts) + R);\n"
-"b0 = 1.0 / (2*((2*L/Ts) + R));\n"
-"\n"
-"b1 = b0;\n"
-"*/\n"
-"\n"
-"/*\n"
-"a1 = (2 * L)/(2 * L - Ts*R);\n"
-"b0 = (2 * L + Ts*R)/(2 * L);\n"
-"b1 = -(Ts/(4*L));\n"
-"*/\n"
-"u0=0.0;\n"
-"u1=0.0;\n"
-"\n"
-"k1 = (2.0*L - 2.0*R*Ts)/(2.0*L + 2.0*R*Ts);\n"
-"k2 = Ts/(2.0*L + 2.0*R*Ts);"
-        Show          off
-      }
-      Parameter {
-        Variable      "OutputFcn"
-        Value         "if(S1 == 1 && S4 == 1)\n"
-"    vinv = Vdc;\n"
-"\n"
-"else if(S2 == 1 && S3 == 1)\n"
-"    vinv = -Vdc;\n"
-"\n"
-"else\n"
-"    vinv = 0.0;\n"
-"    \n"
-"    \n"
-"//iL =(iL + (Ts/L)*(vinv - vg))/(1 + (R*Ts/L));\n"
-"//iL = iL0 + ((vinv - vg - 2*R*iL0)*Ts)/(2*L);\n"
-"\n"
-"u0 = vinv - vg;\n"
-"\n"
-"iL = a1*iL0 + b0*u0 + b1*u1;\n"
-"\n"
-"\n"
-"//iL = k1*iL0 + k2*(u0 + u1);\n"
-"\n"
-"Output(0) = iL;\n"
-"//Output(1) = vg;\n"
-        Show          off
-      }
-      Parameter {
-        Variable      "UpdateFcn"
-        Value         "u1 = u0;\n"
-"iL0 = iL;"
-        Show          off
-      }
-      Parameter {
-        Variable      "DerivativeFcn"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "TerminateFcn"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "StoreCustomStateFcn"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "RestoreCustomStateFcn"
-        Value         ""
-        Show          off
-      }
-    }
-    Component {
-      Type          SignalMux
-      Name          "Mux"
-      Show          off
-      Position      [650, 680]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "Width"
-        Value         "3"
-        Show          off
-      }
-    }
-    Component {
-      Type          CScript
-      Name          "Controle\ne\nPWM"
-      Show          on
-      Position      [720, 680]
-      Direction     up
-      Flipped       off
-      LabelPosition north
-      Parameter {
-        Variable      "DialogGeometry"
-        Value         "[948 279 458 320]"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumInputs"
-        Value         "3"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumOutputs"
-        Value         "5"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumContStates"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumDiscStates"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumZCSignals"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "DirectFeedthrough"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "Ts"
-        Value         "1/(15e6)"
-        Show          off
-      }
-      Parameter {
-        Variable      "TerminalBasedSampleTimes"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "Parameters"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "LangStandard"
-        Value         "2"
-        Show          off
-      }
-      Parameter {
-        Variable      "GnuExtensions"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "RuntimeCheck"
-        Value         "2"
-        Show          off
-      }
-      Parameter {
-        Variable      "HighlightLevel"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "Declarations"
-        Value         base64 "I2luY2x1ZGUgPG1hdGguaD4KCiNkZWZpbmUgSXJlZiBJbnB1"
-"dCgwKQojZGVmaW5lIGlMIElucHV0KDEpCiNkZWZpbmUgdmcgSW5wdXQoMikKCiNkZWZpbmUgRkNMS"
-"yAxNWU2ICAgICAgICAgLy8gZnJlcXXDqm5jaWEgZG8gY2xvY2sgcGFyYSBnZXJhw6fDo28gZG8gUF"
-"dNIGRpZ2l0YWwKI2RlZmluZSBGU1cgIDIwMDAwLjAgICAgICAgLy8gZnJlcXXDqm5jaWEgZGVzZWp"
-"hZGEgcGFyYSBhIGZyZXF1w6puY2lhIGRlIGNvbXV0YcOnw6NvCgoKc3RhdGljIGludCBOOyAgICAg"
-"ICAgLy8gbsO6bWVybyBkZSBjb250YWdlbnMgcG9yIHBlcsOtb2RvCnN0YXRpYyBpbnQgY291bnQ7I"
-"CAgIC8vIGNvbnRhZG9yIHVwLWRvd24gCnN0YXRpYyBpbnQgZGlyID0gMTsgICAgICAvLyBkaXJlw6"
-"fDo28gKCsxIG91IC0xKQpzdGF0aWMgZG91YmxlIGNhcnJpZXI7ICAvLyBwb3J0YWRvcmEgdHJpYW5"
-"ndWxhciAoLTEgYSAxKQoKCgpkb3VibGUgZXJybyA9IDA7IC8vIEVycm8gZGUgY29ycmVudGUKZG91"
-"YmxlIGUwOwpkb3VibGUgZTE7CmRvdWJsZSBlMjsKZG91YmxlIHU7CmRvdWJsZSB2aTsKZG91YmxlI"
-"HZpcmVmOwpkb3VibGUgdXAgPSAwOyAvL0NvbnRyb2xlIHByb3BvcmNpb25hbApkb3VibGUgdWlyID"
-"0gMDsgLy9Db250cm9sZSBpbnRlZ3JhbCByZXNzb2FudGUKZG91YmxlIHVyMDsKZG91YmxlIHVyMTs"
-"KZG91YmxlIHVyMjsKCnN0YXRpYyBpbnQgUzEsIFMyLCBTMywgUzQ7Cgpkb3VibGUgS3AgPSAwLjE7"
-"IC8vR2FuaG8gcHJvcG9yY2lvbmFsIGNhbGN1bGFkbwpkb3VibGUgVGkgPSAwLjAwMDcxNjE5NzsgL"
-"y90aSBkbyBpbnRlZ3JhZG9yIGNhbGN1bGFkbwpkb3VibGUgVmRjID0gNDAwOyAvLyB0ZW5zw6NvIG"
-"RhIGZvbnRlCgovLyBWYWxvcmVzIGRvIHJlc29hbnRlCi8vIFIxdHAKLy9OPTAKLyoKZG91YmxlIGE"
-"xID0gLTEuOTk5NzMzOwpkb3VibGUgYTIgPSAxOwpkb3VibGUgYjAgPSAyNC45OWUtNjsKZG91Ymxl"
-"IGIxID0gMDsKZG91YmxlIGIyID0gLTI0Ljk5ZS02OwoqLwogLy9OPTEKIC8qCmRvdWJsZSBhMSA9I"
-"C0xLjk5OTczMzsKZG91YmxlIGEyID0gMTsKZG91YmxlIGIwID0gMjQuOTllLTY7CmRvdWJsZSBiMS"
-"A9IC04Ljg4MmUtOTsKZG91YmxlIGIyID0gLTI0Ljk5ZS02OwoqLwovL049MiBlc3NlIHTDoSBib20"
-"KCmRvdWJsZSBhMSA9IC0xLjk5OTczMzsKZG91YmxlIGEyID0gMTsKZG91YmxlIGIwID0gMjQuOTdl"
-"LTY7CmRvdWJsZSBiMSA9IC0xNy43NmUtOTsKZG91YmxlIGIyID0gLTI0Ljk5ZS02OwoKCi8vUjJ0c"
-"AovKgpkb3VibGUgYTEgPSAtMS45OTk3MzM7CmRvdWJsZSBhMiA9IDE7CmRvdWJsZSBiMCA9IDAuOT"
-"k4ODQ7CmRvdWJsZSBiMSA9IC0xLjk5ODQ7CmRvdWJsZSBiMiA9IDAuOTk5NTU1OTsKKi8KCmRvdWJ"
-"sZSBrcDsgLy9rcCBjYWxjdWxhZG8gZGEgRlQKZG91YmxlIGtpOyAvLyBraSBkYSBGVAoKZG91Ymxl"
-"IEsxOwpkb3VibGUgSzI7CmRvdWJsZSB3bzsKZG91YmxlIGZuID0gNjA7CmRvdWJsZSBUczs="
-        Show          off
-      }
-      Parameter {
-        Variable      "StartFcn"
-        Value         base64 "CiNkZWZpbmUgUEkgMy4xNDE1CmtwID0gS3AqVmRjOyAvL2tw"
-"IGNhbGN1bGFkbyBkYSBGVApraSA9IEtwKlZkYy9UaTsgLy8ga2kgZGEgRlQKCk4gPSAoaW50KShGQ"
-"0xLIC8gKDIuMCAqIEZTVykpOyAvLyBuw7ptZXJvIGRlIGNvbnRhZ2Vucwpjb3VudCA9IDA7CnZpcm"
-"VmID0gMDsKVHMgPSAxL0ZTVzsKd28gPSAyKlBJKmZuOwpLMSA9IHNpbih3bypUcykvKDIqd28pOwp"
-"LMiA9IDIqY29zKHdvKlRzKTs="
-        Show          off
-      }
-      Parameter {
-        Variable      "OutputFcn"
-        Value         base64 "Ly8gR2VyYcOnw6NvIGRhIHRyaWFuZ3VsYXIgKC0xIGEgMSkK"
-"CmNhcnJpZXIgPSAyLjAgKiAoKGRvdWJsZSljb3VudCAvIChkb3VibGUpTikgLSAxLjA7CgpTMSA9I"
-"Ch2aXJlZiA+PSBjYXJyaWVyKTsKUzIgPSAhUzE7CgpTMyA9ICgtdmlyZWYgPj0gY2Fycmllcik7Cl"
-"M0ID0gIVMzOwoKCk91dHB1dCgwKSA9IFMxOwpPdXRwdXQoMSkgPSBTMjsKT3V0cHV0KDIpID0gUzM"
-"7Ck91dHB1dCgzKSA9IFM0OwovL091dHB1dCg0KSA9IGNhcnJpZXI7Ck91dHB1dCg0KSA9IHZnOw=="
-        Show          off
-      }
-      Parameter {
-        Variable      "UpdateFcn"
-        Value         base64 "aWYgKGNvdW50ID09IE4pCnsKCWVycm8gPSBJcmVmIC0gaUw7"
-"IC8vIEVycm8gZGUgY29ycmVudGUKCgl1cCA9IGtwICogZXJybzsgLy8gQ29udHJvbGUgcHJvcG9yY"
-"2lvbmFsCgoJZTAgPSBraSAqIGVycm87IC8vIEdhbmhvIGludGVncmFsIGVtIGNpbWEgZG8gZXJyby"
-"BkZSBjb3JyZW50ZQoKCXVyMCA9IC1hMSp1cjEgLSBhMip1cjIgKyBiMCplMCArIGIxKmUxICsgYjI"
-"qZTI7IC8vIENvbnRyb2xlIHJlc3NvYW50ZQoJLy91cjAgPSAtdXIyICsgSzIqdXIxICsgSzEqZTAg"
-"LSBLMSplMjsKCgkvLyBBdHVhbGl6YSBhcyB2YXJpYXZlaXMKCWUyID0gZTE7CgllMSA9IGUwOwoKC"
-"XVyMiA9IHVyMTsKCXVyMSA9IHVyMDsKCQoJdSA9IHVwICsgdXIwOyAvLyBQcm9wb3JjaW9uYWwgbW"
-"FpcyByZXNzb2FudGUKfQoKCgp2aSA9IHUgKyB2ZzsgLy9GZWVkZm9yd2FyZAoKdmlyZWYgPSB2aS9"
-"WZGM7IC8vc2HDrWRvIGRvIGdhbmhvIGRlIDEvVmRjCgoKLy8gRXhlbXBsbyBkZSBQV00gYmlwb2xh"
-"ciAoMiBuw612ZWlzKQoKY291bnQgKz0gZGlyOwoKCi8vIFNhdHVyYcOnw6NvICsgcmV2ZXJzw6NvC"
-"mlmIChjb3VudCA+PSBOKSB7CiAgICBjb3VudCA9IE47CiAgICBkaXIgPSAtMTsKfQplbHNlIGlmIC"
-"hjb3VudCA8PSAwKSB7CiAgICBjb3VudCA9IDA7CiAgICBkaXIgPSAxOwp9"
-        Show          off
-      }
-      Parameter {
-        Variable      "DerivativeFcn"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "TerminateFcn"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "StoreCustomStateFcn"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "RestoreCustomStateFcn"
-        Value         ""
-        Show          off
-      }
-    }
-    Component {
       Type          Goto
       Name          "Goto"
       Show          off
-      Position      [810, 150]
+      Position      [475, 135]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -1934,7 +1120,7 @@ Plecs {
       Type          From
       Name          "From1"
       Show          off
-      Position      [610, 700]
+      Position      [730, 690]
       Direction     right
       Flipped       off
       LabelPosition south
@@ -1958,13 +1144,13 @@ Plecs {
       Type          Goto
       Name          "Goto1"
       Show          off
-      Position      [325, 300]
+      Position      [280, 170]
       Direction     left
       Flipped       off
       LabelPosition north
       Parameter {
         Variable      "Tag"
-        Value         "iL"
+        Value         "iL_PIL"
         Show          off
       }
       Parameter {
@@ -1988,7 +1174,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Width"
-        Value         "3"
+        Value         "4"
         Show          off
       }
     }
@@ -2000,11 +1186,11 @@ Plecs {
       Direction     up
       Flipped       on
       LabelPosition north
-      Location      [769, 30; 1535, 853]
+      Location      [0, 26; 1536, 849]
       State         "AAAA/wAAAAD9AAAAAgAAAAEAAAC0AAAC6fwCAAAAA/sAAAAQAFoAbwBvA"
 "G0AQQByAGUAYQAAAAAA/////wAAADYA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
 "///wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAMAAAAukAAABoAP///wAAAAMAAAVWAAAAm/w"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAAAABVYAAABQAP///wAAAv4AAAMcAAAA"
+"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAAAABVYAAABQAP///wAABgAAAAMcAAAA"
 "BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
 "AAAAA=="
       SavedViews    "AAAAAgAAAAA="
@@ -2019,7 +1205,7 @@ Plecs {
       TimeRange     "0"
       ScrollingMode "1"
       SingleTimeAxis "1"
-      Open          "1"
+      Open          "0"
       Ts            "-1"
       SampleLimit   "0"
       XAxisLabel    "Tempo (s)"
@@ -2029,7 +1215,7 @@ Plecs {
         AutoScale     1
         MinValue      0
         MaxValue      1
-        Signals       {"PIL", "SIL"}
+        Signals       {"PIL", "SIL", "IRef"}
         SignalTypes   [ ]
         AxisLabel     "Corrente (A)"
         Untangle      0
@@ -2047,7 +1233,7 @@ Plecs {
           AutoScale     1
           MinValue      0
           MaxValue      1
-          Signals       {"PIL", "SIL"}
+          Signals       {"PIL", "SIL", "IRef"}
           Untangle      0
           KeepBaseline  off
           BaselineValue 0
@@ -2064,7 +1250,7 @@ Plecs {
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "iL"
+        Value         "iL_PIL"
         Show          off
       }
       Parameter {
@@ -2077,15 +1263,6 @@ Plecs {
         Value         "1"
         Show          off
       }
-    }
-    Component {
-      Type          Ammeter
-      Name          "Am2"
-      Show          off
-      Position      [350, 170]
-      Direction     right
-      Flipped       off
-      LabelPosition north
     }
     Component {
       Type          Subsystem
@@ -2125,8 +1302,8 @@ Plecs {
       }
       Schematic {
         Location      [265, 72; 1167, 295]
-        ZoomFactor    1.30957
-        SliderPosition [135, 86]
+        ZoomFactor    0.873843
+        SliderPosition [0, 0]
         ShowBrowser   off
         BrowserWidth  100
         Component {
@@ -3768,14 +2945,62 @@ Plecs {
       }
     }
     Component {
+      Type          From
+      Name          "From"
+      Show          off
+      Position      [270, 335]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "iL_PIL"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "From3"
+      Show          off
+      Position      [270, 375]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "vg"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
       Type          Subsystem
-      Name          "PWM"
+      Name          "PIL"
       Show          on
-      Position      [730, 1060]
+      Position      [320, 350]
       Direction     up
       Flipped       off
       LabelPosition north
-      Frame         [-20, -25; 20, 25]
+      Frame         [-15, -40; 15, 40]
       SampleTime    "-1"
       CodeGenDiscretizationMethod "2"
       CodeGenTarget "Generic"
@@ -3785,33 +3010,2260 @@ Plecs {
       MaskIconRotates on
       Terminal {
         Type          Output
-        Position      [24, -15]
+        Position      [19, -30]
         Direction     right
       }
       Terminal {
         Type          Output
-        Position      [24, -5]
+        Position      [19, -10]
         Direction     right
       }
       Terminal {
         Type          Output
-        Position      [24, 5]
+        Position      [19, 10]
         Direction     right
       }
       Terminal {
         Type          Output
-        Position      [24, 15]
+        Position      [19, 30]
         Direction     right
       }
       Terminal {
         Type          Input
-        Position      [-20, 0]
+        Position      [-15, 25]
+        Direction     left
+      }
+      Terminal {
+        Type          Input
+        Position      [-15, -15]
+        Direction     left
+      }
+      Schematic {
+        Location      [448, 168; 778, 425]
+        ZoomFactor    1
+        SliderPosition [0, 0]
+        ShowBrowser   off
+        BrowserWidth  100
+        Component {
+          Type          Subsystem
+          Name          "PWM"
+          Show          on
+          Position      [230, 140]
+          Direction     up
+          Flipped       off
+          LabelPosition north
+          Frame         [-20, -25; 20, 25]
+          SampleTime    "-1"
+          CodeGenDiscretizationMethod "2"
+          CodeGenTarget "Generic"
+          MaskDisplayLang "2"
+          MaskIconFrame on
+          MaskIconOpaque off
+          MaskIconRotates on
+          Terminal {
+            Type          Output
+            Position      [24, -15]
+            Direction     right
+          }
+          Terminal {
+            Type          Output
+            Position      [24, -5]
+            Direction     right
+          }
+          Terminal {
+            Type          Output
+            Position      [24, 5]
+            Direction     right
+          }
+          Terminal {
+            Type          Output
+            Position      [24, 15]
+            Direction     right
+          }
+          Terminal {
+            Type          Input
+            Position      [-20, 0]
+            Direction     left
+          }
+          Schematic {
+            Location      [363, 120; 844, 470]
+            ZoomFactor    1.49863
+            SliderPosition [104, 2]
+            ShowBrowser   off
+            BrowserWidth  100
+            Component {
+              Type          RelationalOperator
+              Name          "Relational\nOperator2"
+              Show          off
+              Position      [315, 80]
+              Direction     right
+              Flipped       off
+              LabelPosition south
+              Parameter {
+                Variable      "Operator"
+                Value         "5"
+                Show          off
+              }
+            }
+            Component {
+              Type          TriangleGenerator
+              Name          "Triangular Wave1"
+              Show          off
+              Position      [225, 135]
+              Direction     right
+              Flipped       off
+              LabelPosition south
+              Parameter {
+                Variable      "Min"
+                Value         "-1"
+                Show          off
+              }
+              Parameter {
+                Variable      "Max"
+                Value         "1"
+                Show          off
+              }
+              Parameter {
+                Variable      "f"
+                Value         "fs"
+                Show          off
+              }
+              Parameter {
+                Variable      "DutyCycle"
+                Value         "0.5"
+                Show          off
+              }
+              Parameter {
+                Variable      "Delay"
+                Value         "0"
+                Show          off
+              }
+            }
+            Component {
+              Type          RelationalOperator
+              Name          "Relational\nOperator3"
+              Show          off
+              Position      [315, 180]
+              Direction     left
+              Flipped       on
+              LabelPosition north
+              Parameter {
+                Variable      "Operator"
+                Value         "5"
+                Show          off
+              }
+            }
+            Component {
+              Type          Gain
+              Name          "Gain4"
+              Show          off
+              Position      [225, 185]
+              Direction     right
+              Flipped       off
+              LabelPosition south
+              Parameter {
+                Variable      "K"
+                Value         "-1"
+                Show          off
+              }
+              Parameter {
+                Variable      "Multiplication"
+                Value         "1"
+                Show          off
+              }
+              Parameter {
+                Variable      "OutputDataType"
+                Value         "11"
+                Show          off
+              }
+              Parameter {
+                Variable      "DataTypeOverflowMode"
+                Value         "1"
+                Show          off
+              }
+              Parameter {
+                Variable      "GainDataType"
+                Value         "11"
+                Show          off
+              }
+            }
+            Component {
+              Type          LogicalOperator
+              Name          "Logical\nOperator2"
+              Show          off
+              Position      [385, 110]
+              Direction     up
+              Flipped       off
+              LabelPosition south
+              Parameter {
+                Variable      "Operator"
+                Value         "6"
+                Show          off
+              }
+              Parameter {
+                Variable      "Inputs"
+                Value         "2"
+                Show          off
+              }
+            }
+            Component {
+              Type          LogicalOperator
+              Name          "Logical\nOperator3"
+              Show          off
+              Position      [385, 210]
+              Direction     up
+              Flipped       off
+              LabelPosition south
+              Parameter {
+                Variable      "Operator"
+                Value         "6"
+                Show          off
+              }
+              Parameter {
+                Variable      "Inputs"
+                Value         "2"
+                Show          off
+              }
+            }
+            Component {
+              Type          Output
+              Name          "S1"
+              Show          on
+              Position      [465, 80]
+              Direction     right
+              Flipped       off
+              LabelPosition south
+              Parameter {
+                Variable      "Index"
+                Value         "1"
+                Show          on
+              }
+              Parameter {
+                Variable      "Width"
+                Value         "-1"
+                Show          off
+              }
+            }
+            Component {
+              Type          Output
+              Name          "S2"
+              Show          on
+              Position      [465, 110]
+              Direction     right
+              Flipped       off
+              LabelPosition south
+              Parameter {
+                Variable      "Index"
+                Value         "2"
+                Show          on
+              }
+              Parameter {
+                Variable      "Width"
+                Value         "-1"
+                Show          off
+              }
+            }
+            Component {
+              Type          Output
+              Name          "S3"
+              Show          on
+              Position      [465, 180]
+              Direction     right
+              Flipped       off
+              LabelPosition south
+              Parameter {
+                Variable      "Index"
+                Value         "3"
+                Show          on
+              }
+              Parameter {
+                Variable      "Width"
+                Value         "-1"
+                Show          off
+              }
+            }
+            Component {
+              Type          Output
+              Name          "S4"
+              Show          on
+              Position      [465, 210]
+              Direction     right
+              Flipped       off
+              LabelPosition south
+              Parameter {
+                Variable      "Index"
+                Value         "4"
+                Show          on
+              }
+              Parameter {
+                Variable      "Width"
+                Value         "-1"
+                Show          off
+              }
+            }
+            Component {
+              Type          Input
+              Name          "u"
+              Show          on
+              Position      [60, 135]
+              Direction     right
+              Flipped       off
+              LabelPosition south
+              Parameter {
+                Variable      "Index"
+                Value         "5"
+                Show          on
+              }
+              Parameter {
+                Variable      "Width"
+                Value         "-1"
+                Show          off
+              }
+            }
+            Component {
+              Type          Scope
+              Name          "Scope"
+              Show          on
+              Position      [395, 35]
+              Direction     up
+              Flipped       off
+              LabelPosition south
+              Location      [363, 120; 713, 356]
+              State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQA"
+"FoAbwBvAG0AQQByAGUAYQAAAAAA/////wAAADYA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcw"
+"AAAAAA/////wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABoAP///wAAAAMAAAA"
+"AAAAAAPwBAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABQAP///wAAAV4A"
+"AADRAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP///"
+"/8AAAAAAAAAAA=="
+              SavedViews    "AAAAAgAAAAA="
+              HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":174,\"Labe"
+"ls\":[],\"VisualIdxs\":[]}"
+              PlotPalettes  "AAAAAQAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+              Axes          "1"
+              TimeRange     "0.0"
+              ScrollingMode "1"
+              SingleTimeAxis "1"
+              Open          "0"
+              Ts            "-1"
+              SampleLimit   "0"
+              XAxisLabel    "Time / s"
+              ShowLegend    "1"
+              Axis {
+                Name          ""
+                AutoScale     1
+                MinValue      0
+                MaxValue      1
+                Signals       {}
+                SignalTypes   [ ]
+                Untangle      0
+                KeepBaseline  off
+                BaselineValue 0
+              }
+              Fourier {
+                SingleXAxis       on
+                AxisLabel         "Frequency / Hz"
+                Scaling           0
+                PhaseDisplay      0
+                ShowFourierLegend off
+                Axis {
+                  Name          ""
+                  AutoScale     1
+                  MinValue      0
+                  MaxValue      1
+                  Signals       {}
+                  Untangle      0
+                  KeepBaseline  off
+                  BaselineValue 0
+                }
+              }
+            }
+            Component {
+              Type          Scope
+              Name          "Scope1"
+              Show          on
+              Position      [285, 35]
+              Direction     up
+              Flipped       off
+              LabelPosition south
+              Location      [0, 23; 1366, 699]
+              State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQA"
+"FoAbwBvAG0AQQByAGUAYQAAAAAA/////wAAADYA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcw"
+"AAAAAA/////wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABoAP///wAAAAMAAAA"
+"AAAAAAPwBAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABSAP///wAABVYA"
+"AAKJAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP///"
+"/8AAAAAAAAAAA=="
+              SavedViews    "AAAAAgAAAAA="
+              HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":112,\"Labe"
+"ls\":[],\"VisualIdxs\":[]}"
+              PlotPalettes  "AAAAAQAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+              Axes          "1"
+              TimeRange     "0.0"
+              ScrollingMode "1"
+              SingleTimeAxis "1"
+              Open          "0"
+              Ts            "-1"
+              SampleLimit   "0"
+              XAxisLabel    "Time / s"
+              ShowLegend    "1"
+              Axis {
+                Name          ""
+                AutoScale     1
+                MinValue      0
+                MaxValue      1
+                Signals       {}
+                SignalTypes   [ ]
+                Untangle      0
+                KeepBaseline  off
+                BaselineValue 0
+              }
+              Fourier {
+                SingleXAxis       on
+                AxisLabel         "Frequency / Hz"
+                Scaling           0
+                PhaseDisplay      0
+                ShowFourierLegend off
+                Axis {
+                  Name          ""
+                  AutoScale     1
+                  MinValue      0
+                  MaxValue      1
+                  Signals       {}
+                  Untangle      0
+                  KeepBaseline  off
+                  BaselineValue 0
+                }
+              }
+            }
+            Connection {
+              Type          Signal
+              SrcComponent  "Gain4"
+              SrcTerminal   2
+              DstComponent  "Relational\nOperator3"
+              DstTerminal   1
+            }
+            Connection {
+              Type          Signal
+              SrcComponent  "Relational\nOperator3"
+              SrcTerminal   3
+              Points        [355, 180]
+              Branch {
+                DstComponent  "Logical\nOperator3"
+                DstTerminal   2
+              }
+              Branch {
+                DstComponent  "S3"
+                DstTerminal   1
+              }
+            }
+            Connection {
+              Type          Signal
+              SrcComponent  "Triangular Wave1"
+              SrcTerminal   1
+              Points        [275, 135]
+              Branch {
+                Points        [275, 85]
+                DstComponent  "Relational\nOperator2"
+                DstTerminal   2
+              }
+              Branch {
+                Points        [275, 175]
+                DstComponent  "Relational\nOperator3"
+                DstTerminal   2
+              }
+            }
+            Connection {
+              Type          Signal
+              SrcComponent  "Logical\nOperator2"
+              SrcTerminal   1
+              DstComponent  "S2"
+              DstTerminal   1
+            }
+            Connection {
+              Type          Signal
+              SrcComponent  "Logical\nOperator3"
+              SrcTerminal   1
+              DstComponent  "S4"
+              DstTerminal   1
+            }
+            Connection {
+              Type          Signal
+              SrcComponent  "u"
+              SrcTerminal   1
+              Points        [85, 135]
+              Branch {
+                Points        [85, 75; 250, 75]
+                Branch {
+                  DstComponent  "Relational\nOperator2"
+                  DstTerminal   1
+                }
+                Branch {
+                  Points        [250, 35]
+                  DstComponent  "Scope1"
+                  DstTerminal   1
+                }
+              }
+              Branch {
+                Points        [85, 185]
+                DstComponent  "Gain4"
+                DstTerminal   1
+              }
+            }
+            Connection {
+              Type          Signal
+              SrcComponent  "Relational\nOperator2"
+              SrcTerminal   3
+              Points        [350, 80]
+              Branch {
+                Points        [355, 80]
+                Branch {
+                  DstComponent  "Logical\nOperator2"
+                  DstTerminal   2
+                }
+                Branch {
+                  DstComponent  "S1"
+                  DstTerminal   1
+                }
+              }
+              Branch {
+                Points        [350, 35]
+                DstComponent  "Scope"
+                DstTerminal   1
+              }
+            }
+          }
+        }
+        Component {
+          Type          CScript
+          Name          "Enviar e ler dados \ndo Microcontrolador\n(PIL)"
+          Show          on
+          Position      [145, 140]
+          Direction     up
+          Flipped       on
+          LabelPosition north
+          Parameter {
+            Variable      "DialogGeometry"
+            Value         "[560 182 458 320]"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumInputs"
+            Value         "2"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumOutputs"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumContStates"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumDiscStates"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumZCSignals"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "DirectFeedthrough"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "Ts"
+            Value         "1/20e3"
+            Show          off
+          }
+          Parameter {
+            Variable      "TerminalBasedSampleTimes"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "Parameters"
+            Value         "\"COM6\""
+            Show          off
+          }
+          Parameter {
+            Variable      "LangStandard"
+            Value         "2"
+            Show          off
+          }
+          Parameter {
+            Variable      "GnuExtensions"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "RuntimeCheck"
+            Value         "2"
+            Show          off
+          }
+          Parameter {
+            Variable      "HighlightLevel"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "Declarations"
+            Value         "#include <math.h>\n"
+"#include <windows.h>\n"
+"#include <stdio.h>\n"
+"HANDLE serialHandle;\n"
+            Show          off
+          }
+          Parameter {
+            Variable      "StartFcn"
+            Value         "char fullPath[20]; // Buffer para armazenar o camin"
+"ho completo, como \"\\\\\\\\.\\\\COM4\"\n"
+"snprintf(fullPath, sizeof(fullPath), \"\\\\\\\\.\\\\%s\", ParamStringData(0))"
+"; \n"
+"serialHandle = CreateFile(fullPath, GENERIC_READ | GENERIC_WRITE, 0, 0, OPEN_"
+"EXISTING, FILE_ATTRIBUTE_NORMAL, 0);\n"
+"// Do some basic settings\n"
+"DCB serialParams = { 0 };\n"
+"serialParams.DCBlength = sizeof(serialParams);\n"
+"GetCommState(serialHandle, &serialParams);\n"
+"serialParams.BaudRate = 115200;\n"
+"serialParams.ByteSize = 8;\n"
+"serialParams.StopBits = ONESTOPBIT;\n"
+"serialParams.Parity = NOPARITY;\n"
+"SetCommState(serialHandle, &serialParams);"
+            Show          off
+          }
+          Parameter {
+            Variable      "OutputFcn"
+            Value         "float iL = InputSignal(0,0),duty;\n"
+"float vg = InputSignal(0,1);\n"
+"WriteFile(serialHandle,&iL,4,NULL,NULL);\n"
+"WriteFile(serialHandle,&vg,4,NULL,NULL);\n"
+"ReadFile(serialHandle,&duty,4,NULL,NULL);\n"
+"OutputSignal(0,0) = duty;"
+            Show          off
+          }
+          Parameter {
+            Variable      "UpdateFcn"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "DerivativeFcn"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "TerminateFcn"
+            Value         "CloseHandle(serialHandle);"
+            Show          off
+          }
+          Parameter {
+            Variable      "StoreCustomStateFcn"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "RestoreCustomStateFcn"
+            Value         ""
+            Show          off
+          }
+        }
+        Component {
+          Type          SignalMux
+          Name          "Mux1"
+          Show          off
+          Position      [55, 140]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Width"
+            Value         "2"
+            Show          off
+          }
+        }
+        Component {
+          Type          Output
+          Name          "S1"
+          Show          on
+          Position      [310, 90]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Index"
+            Value         "1"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Output
+          Name          "S2"
+          Show          on
+          Position      [310, 120]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Index"
+            Value         "2"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Output
+          Name          "S3"
+          Show          on
+          Position      [310, 170]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Index"
+            Value         "3"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Output
+          Name          "S4"
+          Show          on
+          Position      [310, 210]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Index"
+            Value         "4"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Input
+          Name          "VG"
+          Show          on
+          Position      [20, 160]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Index"
+            Value         "5"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Input
+          Name          "iL"
+          Show          on
+          Position      [20, 115]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Index"
+            Value         "6"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Mux1"
+          SrcTerminal   1
+          DstComponent  "Enviar e ler dados \ndo Microcontrolador\n(PIL)"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Enviar e ler dados \ndo Microcontrolador\n(PIL)"
+          SrcTerminal   2
+          DstComponent  "PWM"
+          DstTerminal   5
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "PWM"
+          SrcTerminal   1
+          Points        [270, 125; 270, 90]
+          DstComponent  "S1"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "PWM"
+          SrcTerminal   2
+          Points        [275, 135; 275, 120]
+          DstComponent  "S2"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "PWM"
+          SrcTerminal   3
+          Points        [275, 145; 275, 170]
+          DstComponent  "S3"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "PWM"
+          SrcTerminal   4
+          Points        [270, 155; 270, 210]
+          DstComponent  "S4"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "VG"
+          SrcTerminal   1
+          DstComponent  "Mux1"
+          DstTerminal   3
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "iL"
+          SrcTerminal   1
+          DstComponent  "Mux1"
+          DstTerminal   2
+        }
+      }
+    }
+    Component {
+      Type          Subsystem
+      Name          "SIL"
+      Show          on
+      Position      [810, 680]
+      Direction     up
+      Flipped       off
+      LabelPosition north
+      Frame         [-20, -30; 20, 30]
+      SampleTime    "-1"
+      CodeGenDiscretizationMethod "2"
+      CodeGenTarget "Generic"
+      MaskDisplayLang "2"
+      MaskIconFrame on
+      MaskIconOpaque off
+      MaskIconRotates on
+      Terminal {
+        Type          Output
+        Position      [24, 0]
+        Direction     right
+      }
+      Terminal {
+        Type          Input
+        Position      [-20, 10]
+        Direction     left
+      }
+      Terminal {
+        Type          Input
+        Position      [-20, -10]
+        Direction     left
+      }
+      Schematic {
+        Location      [448, 168; 930, 389]
+        ZoomFactor    1
+        SliderPosition [41, 0]
+        ShowBrowser   off
+        BrowserWidth  100
+        Component {
+          Type          CScript
+          Name          "Inversor"
+          Show          on
+          Position      [310, 85]
+          Direction     up
+          Flipped       off
+          LabelPosition north
+          Parameter {
+            Variable      "DialogGeometry"
+            Value         "[108 261 458 320]"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumInputs"
+            Value         "5"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumOutputs"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumContStates"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumDiscStates"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumZCSignals"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "DirectFeedthrough"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "Ts"
+            Value         "Ts"
+            Show          off
+          }
+          Parameter {
+            Variable      "TerminalBasedSampleTimes"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "Parameters"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "LangStandard"
+            Value         "2"
+            Show          off
+          }
+          Parameter {
+            Variable      "GnuExtensions"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "RuntimeCheck"
+            Value         "2"
+            Show          off
+          }
+          Parameter {
+            Variable      "HighlightLevel"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "Declarations"
+            Value         base64 "I2RlZmluZSBTMSBJbnB1dCgwKQojZGVmaW5lIFMyIElu"
+"cHV0KDEpCiNkZWZpbmUgUzMgSW5wdXQoMikKI2RlZmluZSBTNCBJbnB1dCgzKQojZGVmaW5lIHZnI"
+"ElucHV0KDQpCiNkZWZpbmUgUEkgMy4xNDE1CgojZGVmaW5lIEZDTEsgMTVlNiAgICAgICAgIC8vIG"
+"ZyZXF1w6puY2lhIGRvIGNsb2NrIHBhcmEgZ2VyYcOnw6NvIGRvIFBXTSBkaWdpdGFsCgpkb3VibGU"
+"gaUw7CmRvdWJsZSBpTDA7CmRvdWJsZSB2aW52Owpkb3VibGUgVmRjID0gNDAwOwpkb3VibGUgZm4g"
+"PSA2MDsKZG91YmxlIGZzID0gMjAwMDA7CmRvdWJsZSBMID0gM2UtMzsKZG91YmxlIFhSID0gMzA7I"
+"Apkb3VibGUgVHM7CmRvdWJsZSBSOwpkb3VibGUgVG47Cgpkb3VibGUgdTA7CmRvdWJsZSB1MTsKZG"
+"91YmxlIGExOwpkb3VibGUgYjE7CmRvdWJsZSBiMDsKCmRvdWJsZSBrMTsKZG91YmxlIGsyOw=="
+            Show          off
+          }
+          Parameter {
+            Variable      "StartFcn"
+            Value         "iL = 0.0;\n"
+"iL0 = 0.0;\n"
+"Ts = 1/FCLK;\n"
+"Tn = 1/fs;\n"
+"//R = 2*PI*fn*L/XR;\n"
+"R = 0.018849555;\n"
+"\n"
+"\n"
+"a1 = ((2*L/Ts) - R) / ((2*L/Ts) + R);\n"
+"\n"
+"b0 = 1.0 / ((2*L/Ts) + R);\n"
+"\n"
+"b1 = b0;\n"
+"\n"
+"\n"
+"/* tava usando esse\n"
+"a1 = ((2*L/Ts) - R) / ((2*L/Ts) + R);\n"
+"b0 = 1.0 / (2*((2*L/Ts) + R));\n"
+"\n"
+"b1 = b0;\n"
+"*/\n"
+"\n"
+"/*\n"
+"a1 = (2 * L)/(2 * L - Ts*R);\n"
+"b0 = (2 * L + Ts*R)/(2 * L);\n"
+"b1 = -(Ts/(4*L));\n"
+"*/\n"
+"u0=0.0;\n"
+"u1=0.0;\n"
+"\n"
+"k1 = (2.0*L - 2.0*R*Ts)/(2.0*L + 2.0*R*Ts);\n"
+"k2 = Ts/(2.0*L + 2.0*R*Ts);"
+            Show          off
+          }
+          Parameter {
+            Variable      "OutputFcn"
+            Value         "if(S1 == 1 && S4 == 1)\n"
+"    vinv = Vdc;\n"
+"\n"
+"else if(S2 == 1 && S3 == 1)\n"
+"    vinv = -Vdc;\n"
+"\n"
+"else\n"
+"    vinv = 0.0;\n"
+"    \n"
+"    \n"
+"//iL =(iL + (Ts/L)*(vinv - vg))/(1 + (R*Ts/L));\n"
+"//iL = iL0 + ((vinv - vg - 2*R*iL0)*Ts)/(2*L);\n"
+"\n"
+"u0 = vinv - vg;\n"
+"\n"
+"iL = a1*iL0 + b0*u0 + b1*u1;\n"
+"\n"
+"\n"
+"//iL = k1*iL0 + k2*(u0 + u1);\n"
+"\n"
+"Output(0) = iL;\n"
+"//Output(1) = vg;\n"
+            Show          off
+          }
+          Parameter {
+            Variable      "UpdateFcn"
+            Value         "u1 = u0;\n"
+"iL0 = iL;"
+            Show          off
+          }
+          Parameter {
+            Variable      "DerivativeFcn"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "TerminateFcn"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "StoreCustomStateFcn"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "RestoreCustomStateFcn"
+            Value         ""
+            Show          off
+          }
+        }
+        Component {
+          Type          SignalMux
+          Name          "Mux"
+          Show          off
+          Position      [105, 85]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Width"
+            Value         "3"
+            Show          off
+          }
+        }
+        Component {
+          Type          CScript
+          Name          "Controle\ne\nPWM"
+          Show          on
+          Position      [175, 85]
+          Direction     up
+          Flipped       off
+          LabelPosition north
+          Parameter {
+            Variable      "DialogGeometry"
+            Value         "[948 279 458 320]"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumInputs"
+            Value         "3"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumOutputs"
+            Value         "5"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumContStates"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumDiscStates"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "NumZCSignals"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "DirectFeedthrough"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "Ts"
+            Value         "1/(15e6)"
+            Show          off
+          }
+          Parameter {
+            Variable      "TerminalBasedSampleTimes"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "Parameters"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "LangStandard"
+            Value         "2"
+            Show          off
+          }
+          Parameter {
+            Variable      "GnuExtensions"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "RuntimeCheck"
+            Value         "2"
+            Show          off
+          }
+          Parameter {
+            Variable      "HighlightLevel"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "Declarations"
+            Value         base64 "I2luY2x1ZGUgPG1hdGguaD4KCiNkZWZpbmUgSXJlZiBJ"
+"bnB1dCgwKQojZGVmaW5lIGlMIElucHV0KDEpCiNkZWZpbmUgdmcgSW5wdXQoMikKCiNkZWZpbmUgR"
+"kNMSyAxNWU2ICAgICAgICAgLy8gZnJlcXXDqm5jaWEgZG8gY2xvY2sgcGFyYSBnZXJhw6fDo28gZG"
+"8gUFdNIGRpZ2l0YWwKI2RlZmluZSBGU1cgIDIwMDAwLjAgICAgICAgLy8gZnJlcXXDqm5jaWEgZGV"
+"zZWphZGEgcGFyYSBhIGZyZXF1w6puY2lhIGRlIGNvbXV0YcOnw6NvCgoKc3RhdGljIGludCBOOyAg"
+"ICAgICAgLy8gbsO6bWVybyBkZSBjb250YWdlbnMgcG9yIHBlcsOtb2RvCnN0YXRpYyBpbnQgY291b"
+"nQ7ICAgIC8vIGNvbnRhZG9yIHVwLWRvd24gCnN0YXRpYyBpbnQgZGlyID0gMTsgICAgICAvLyBkaX"
+"Jlw6fDo28gKCsxIG91IC0xKQpzdGF0aWMgZG91YmxlIGNhcnJpZXI7ICAvLyBwb3J0YWRvcmEgdHJ"
+"pYW5ndWxhciAoLTEgYSAxKQoKCgpkb3VibGUgZXJybyA9IDA7IC8vIEVycm8gZGUgY29ycmVudGUK"
+"ZG91YmxlIGUwOwpkb3VibGUgZTE7CmRvdWJsZSBlMjsKZG91YmxlIHU7CmRvdWJsZSB2aTsKZG91Y"
+"mxlIHZpcmVmOwpkb3VibGUgdXAgPSAwOyAvL0NvbnRyb2xlIHByb3BvcmNpb25hbApkb3VibGUgdW"
+"lyID0gMDsgLy9Db250cm9sZSBpbnRlZ3JhbCByZXNzb2FudGUKZG91YmxlIHVyMDsKZG91YmxlIHV"
+"yMTsKZG91YmxlIHVyMjsKCnN0YXRpYyBpbnQgUzEsIFMyLCBTMywgUzQ7Cgpkb3VibGUgS3AgPSAw"
+"LjE7IC8vR2FuaG8gcHJvcG9yY2lvbmFsIGNhbGN1bGFkbwpkb3VibGUgVGkgPSAwLjAwMDcxNjE5N"
+"zsgLy90aSBkbyBpbnRlZ3JhZG9yIGNhbGN1bGFkbwpkb3VibGUgVmRjID0gNDAwOyAvLyB0ZW5zw6"
+"NvIGRhIGZvbnRlCgovLyBWYWxvcmVzIGRvIHJlc29hbnRlCi8vIFIxdHAKLy9OPTAKLyoKZG91Ymx"
+"lIGExID0gLTEuOTk5NzMzOwpkb3VibGUgYTIgPSAxOwpkb3VibGUgYjAgPSAyNC45OWUtNjsKZG91"
+"YmxlIGIxID0gMDsKZG91YmxlIGIyID0gLTI0Ljk5ZS02OwoqLwogLy9OPTEKIC8qCmRvdWJsZSBhM"
+"SA9IC0xLjk5OTczMzsKZG91YmxlIGEyID0gMTsKZG91YmxlIGIwID0gMjQuOTllLTY7CmRvdWJsZS"
+"BiMSA9IC04Ljg4MmUtOTsKZG91YmxlIGIyID0gLTI0Ljk5ZS02OwoqLwovL049MiBlc3NlIHTDoSB"
+"ib20KCmRvdWJsZSBhMSA9IC0xLjk5OTczMzsKZG91YmxlIGEyID0gMTsKZG91YmxlIGIwID0gMjQu"
+"OTdlLTY7CmRvdWJsZSBiMSA9IC0xNy43NmUtOTsKZG91YmxlIGIyID0gLTI0Ljk5ZS02OwoKCi8vU"
+"jJ0cAovKgpkb3VibGUgYTEgPSAtMS45OTk3MzM7CmRvdWJsZSBhMiA9IDE7CmRvdWJsZSBiMCA9ID"
+"AuOTk4ODQ7CmRvdWJsZSBiMSA9IC0xLjk5ODQ7CmRvdWJsZSBiMiA9IDAuOTk5NTU1OTsKKi8KCmR"
+"vdWJsZSBrcDsgLy9rcCBjYWxjdWxhZG8gZGEgRlQKZG91YmxlIGtpOyAvLyBraSBkYSBGVAoKZG91"
+"YmxlIEsxOwpkb3VibGUgSzI7CmRvdWJsZSB3bzsKZG91YmxlIGZuID0gNjA7CmRvdWJsZSBUczs="
+            Show          off
+          }
+          Parameter {
+            Variable      "StartFcn"
+            Value         base64 "CiNkZWZpbmUgUEkgMy4xNDE1CmtwID0gS3AqVmRjOyAv"
+"L2twIGNhbGN1bGFkbyBkYSBGVApraSA9IEtwKlZkYy9UaTsgLy8ga2kgZGEgRlQKCk4gPSAoaW50K"
+"ShGQ0xLIC8gKDIuMCAqIEZTVykpOyAvLyBuw7ptZXJvIGRlIGNvbnRhZ2Vucwpjb3VudCA9IDA7Cn"
+"ZpcmVmID0gMDsKVHMgPSAxL0ZTVzsKd28gPSAyKlBJKmZuOwpLMSA9IHNpbih3bypUcykvKDIqd28"
+"pOwpLMiA9IDIqY29zKHdvKlRzKTs="
+            Show          off
+          }
+          Parameter {
+            Variable      "OutputFcn"
+            Value         base64 "Ly8gR2VyYcOnw6NvIGRhIHRyaWFuZ3VsYXIgKC0xIGEg"
+"MSkKCmNhcnJpZXIgPSAyLjAgKiAoKGRvdWJsZSljb3VudCAvIChkb3VibGUpTikgLSAxLjA7CgpTM"
+"SA9ICh2aXJlZiA+PSBjYXJyaWVyKTsKUzIgPSAhUzE7CgpTMyA9ICgtdmlyZWYgPj0gY2Fycmllci"
+"k7ClM0ID0gIVMzOwoKCk91dHB1dCgwKSA9IFMxOwpPdXRwdXQoMSkgPSBTMjsKT3V0cHV0KDIpID0"
+"gUzM7Ck91dHB1dCgzKSA9IFM0OwovL091dHB1dCg0KSA9IGNhcnJpZXI7Ck91dHB1dCg0KSA9IHZn"
+"Ow=="
+            Show          off
+          }
+          Parameter {
+            Variable      "UpdateFcn"
+            Value         base64 "aWYgKGNvdW50ID09IE4pCnsKCWVycm8gPSBJcmVmIC0g"
+"aUw7IC8vIEVycm8gZGUgY29ycmVudGUKCgl1cCA9IGtwICogZXJybzsgLy8gQ29udHJvbGUgcHJvc"
+"G9yY2lvbmFsCgoJZTAgPSBraSAqIGVycm87IC8vIEdhbmhvIGludGVncmFsIGVtIGNpbWEgZG8gZX"
+"JybyBkZSBjb3JyZW50ZQoKCXVyMCA9IC1hMSp1cjEgLSBhMip1cjIgKyBiMCplMCArIGIxKmUxICs"
+"gYjIqZTI7IC8vIENvbnRyb2xlIHJlc3NvYW50ZQoJLy91cjAgPSAtdXIyICsgSzIqdXIxICsgSzEq"
+"ZTAgLSBLMSplMjsKCgkvLyBBdHVhbGl6YSBhcyB2YXJpYXZlaXMKCWUyID0gZTE7CgllMSA9IGUwO"
+"woKCXVyMiA9IHVyMTsKCXVyMSA9IHVyMDsKCQoJdSA9IHVwICsgdXIwOyAvLyBQcm9wb3JjaW9uYW"
+"wgbWFpcyByZXNzb2FudGUKfQoKCgp2aSA9IHUgKyB2ZzsgLy9GZWVkZm9yd2FyZAoKdmlyZWYgPSB"
+"2aS9WZGM7IC8vc2HDrWRvIGRvIGdhbmhvIGRlIDEvVmRjCgoKLy8gRXhlbXBsbyBkZSBQV00gYmlw"
+"b2xhciAoMiBuw612ZWlzKQoKY291bnQgKz0gZGlyOwoKCi8vIFNhdHVyYcOnw6NvICsgcmV2ZXJzw"
+"6NvCmlmIChjb3VudCA+PSBOKSB7CiAgICBjb3VudCA9IE47CiAgICBkaXIgPSAtMTsKfQplbHNlIG"
+"lmIChjb3VudCA8PSAwKSB7CiAgICBjb3VudCA9IDA7CiAgICBkaXIgPSAxOwp9"
+            Show          off
+          }
+          Parameter {
+            Variable      "DerivativeFcn"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "TerminateFcn"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "StoreCustomStateFcn"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "RestoreCustomStateFcn"
+            Value         ""
+            Show          off
+          }
+        }
+        Component {
+          Type          ZeroOrderHold
+          Name          "Zero-Order\nHold5"
+          Show          off
+          Position      [415, 85]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Ts"
+            Value         "Tn"
+            Show          off
+          }
+        }
+        Component {
+          Type          Output
+          Name          "iL"
+          Show          on
+          Position      [505, 85]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Index"
+            Value         "1"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Input
+          Name          "VG"
+          Show          on
+          Position      [65, 130]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Index"
+            Value         "2"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Input
+          Name          "iRef"
+          Show          on
+          Position      [70, 35]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Index"
+            Value         "3"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Mux"
+          SrcTerminal   1
+          DstComponent  "Controle\ne\nPWM"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Controle\ne\nPWM"
+          SrcTerminal   2
+          DstComponent  "Inversor"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Inversor"
+          SrcTerminal   2
+          DstComponent  "Zero-Order\nHold5"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "VG"
+          SrcTerminal   1
+          Points        [85, 95]
+          DstComponent  "Mux"
+          DstTerminal   4
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "iRef"
+          SrcTerminal   1
+          DstComponent  "Mux"
+          DstTerminal   2
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Zero-Order\nHold5"
+          SrcTerminal   2
+          Points        [445, 85]
+          Branch {
+            DstComponent  "iL"
+            DstTerminal   1
+          }
+          Branch {
+            Points        [445, 175; 35, 175; 35, 85]
+            DstComponent  "Mux"
+            DstTerminal   3
+          }
+        }
+      }
+    }
+    Component {
+      Type          Goto
+      Name          "Goto2"
+      Show          off
+      Position      [270, 640]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "iRef"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "2"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "From8"
+      Show          off
+      Position      [640, 520]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "iRef"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "From9"
+      Show          off
+      Position      [730, 670]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "iRef"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "From10"
+      Show          off
+      Position      [1130, 755]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "iRef"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "From11"
+      Show          off
+      Position      [1130, 715]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "iL_SIL"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          Goto
+      Name          "Goto3"
+      Show          off
+      Position      [865, 680]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "iL_SIL"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "2"
+        Show          off
+      }
+    }
+    Component {
+      Type          Subsystem
+      Name          base64 "SW52ZXJzb3IgTW9ub2bDoXNpY28KUElM"
+      Show          on
+      Position      [370, 165]
+      Direction     up
+      Flipped       off
+      LabelPosition north
+      Frame         [-50, -45; 50, 45]
+      SampleTime    "-1"
+      CodeGenDiscretizationMethod "2"
+      CodeGenTarget "Generic"
+      MaskDisplayLang "2"
+      MaskIconFrame on
+      MaskIconOpaque off
+      MaskIconRotates on
+      Terminal {
+        Type          Output
+        Position      [54, -30]
+        Direction     right
+      }
+      Terminal {
+        Type          Input
+        Position      [50, 20]
+        Direction     right
+      }
+      Terminal {
+        Type          Output
+        Position      [-54, 5]
+        Direction     left
+      }
+      Schematic {
+        Location      [590, 430; 1418, 731]
+        ZoomFactor    0.873846
+        SliderPosition [0, 0]
+        ShowBrowser   off
+        BrowserWidth  100
+        Component {
+          Type          DCVoltageSource
+          Name          "V_dc1"
+          Show          on
+          Position      [75, 165]
+          Direction     down
+          Flipped       on
+          LabelPosition east
+          Parameter {
+            Variable      "V"
+            Value         "Vdc"
+            Show          off
+          }
+        }
+        Component {
+          Type          IgbtWithDiode
+          Name          "IGBTD4"
+          Show          off
+          Position      [175, 130]
+          Direction     up
+          Flipped       off
+          LabelPosition east
+          Parameter {
+            Variable      "s_init"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "thermal"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "Rth"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "T_init"
+            Value         ""
+            Show          off
+          }
+        }
+        Component {
+          Type          IgbtWithDiode
+          Name          "IGBTD5"
+          Show          off
+          Position      [305, 130]
+          Direction     up
+          Flipped       off
+          LabelPosition east
+          Parameter {
+            Variable      "s_init"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "thermal"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "Rth"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "T_init"
+            Value         ""
+            Show          off
+          }
+        }
+        Component {
+          Type          IgbtWithDiode
+          Name          "IGBTD6"
+          Show          off
+          Position      [175, 205]
+          Direction     up
+          Flipped       off
+          LabelPosition east
+          Parameter {
+            Variable      "s_init"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "thermal"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "Rth"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "T_init"
+            Value         ""
+            Show          off
+          }
+        }
+        Component {
+          Type          IgbtWithDiode
+          Name          "IGBTD7"
+          Show          off
+          Position      [305, 205]
+          Direction     up
+          Flipped       off
+          LabelPosition east
+          Parameter {
+            Variable      "s_init"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "thermal"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "Rth"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "T_init"
+            Value         ""
+            Show          off
+          }
+        }
+        Component {
+          Type          From
+          Name          "From4"
+          Show          off
+          Position      [120, 130]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Tag"
+            Value         "ST1"
+            Show          off
+          }
+          Parameter {
+            Variable      "Visibility"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "NoMatchingCounterpartAction"
+            Value         "1"
+            Show          off
+          }
+        }
+        Component {
+          Type          From
+          Name          "From5"
+          Show          off
+          Position      [120, 205]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Tag"
+            Value         "ST2"
+            Show          off
+          }
+          Parameter {
+            Variable      "Visibility"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "NoMatchingCounterpartAction"
+            Value         "1"
+            Show          off
+          }
+        }
+        Component {
+          Type          From
+          Name          "From6"
+          Show          off
+          Position      [260, 130]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Tag"
+            Value         "ST3"
+            Show          off
+          }
+          Parameter {
+            Variable      "Visibility"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "NoMatchingCounterpartAction"
+            Value         "1"
+            Show          off
+          }
+        }
+        Component {
+          Type          From
+          Name          "From7"
+          Show          off
+          Position      [260, 205]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Tag"
+            Value         "ST4"
+            Show          off
+          }
+          Parameter {
+            Variable      "Visibility"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "NoMatchingCounterpartAction"
+            Value         "1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Voltmeter
+          Name          "Vm2"
+          Show          on
+          Position      [235, 175]
+          Direction     right
+          Flipped       on
+          LabelPosition north
+        }
+        Component {
+          Type          Inductor
+          Name          "L1"
+          Show          off
+          Position      [420, 160]
+          Direction     left
+          Flipped       off
+          LabelPosition north
+          Parameter {
+            Variable      "L"
+            Value         "L"
+            Show          off
+          }
+          Parameter {
+            Variable      "i_init"
+            Value         "0"
+            Show          off
+          }
+        }
+        Component {
+          Type          Resistor
+          Name          "R1"
+          Show          off
+          Position      [475, 160]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "R"
+            Value         "R"
+            Show          off
+          }
+        }
+        Component {
+          Type          Inductor
+          Name          "L2"
+          Show          off
+          Position      [420, 175]
+          Direction     left
+          Flipped       off
+          LabelPosition north
+          Parameter {
+            Variable      "L"
+            Value         "L"
+            Show          off
+          }
+          Parameter {
+            Variable      "i_init"
+            Value         "0"
+            Show          off
+          }
+        }
+        Component {
+          Type          Resistor
+          Name          "R2"
+          Show          off
+          Position      [475, 175]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "R"
+            Value         "R"
+            Show          off
+          }
+        }
+        Component {
+          Type          VoltageSource
+          Name          "V"
+          Show          on
+          Position      [550, 175]
+          Direction     up
+          Flipped       off
+          LabelPosition west
+          Parameter {
+            Variable      "DiscretizationBehavior"
+            Value         "2"
+            Show          off
+          }
+          Parameter {
+            Variable      "StateSpaceInlining"
+            Value         "1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Voltmeter
+          Name          "Vm1"
+          Show          off
+          Position      [670, 175]
+          Direction     up
+          Flipped       off
+          LabelPosition west
+        }
+        Component {
+          Type          Ammeter
+          Name          "Am2"
+          Show          off
+          Position      [365, 175]
+          Direction     right
+          Flipped       off
+          LabelPosition north
+        }
+        Component {
+          Type          Output
+          Name          "vg_medido"
+          Show          on
+          Position      [770, 175]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Index"
+            Value         "1"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Input
+          Name          "vg_sinal"
+          Show          on
+          Position      [615, 175]
+          Direction     left
+          Flipped       off
+          LabelPosition north
+          Parameter {
+            Variable      "Index"
+            Value         "2"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Output
+          Name          "iL"
+          Show          on
+          Position      [365, 285]
+          Direction     up
+          Flipped       on
+          LabelPosition east
+          Parameter {
+            Variable      "Index"
+            Value         "3"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Component {
+          Type          ZeroOrderHold
+          Name          "Zero-Order\nHold"
+          Show          off
+          Position      [715, 175]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Ts"
+            Value         "Tn"
+            Show          off
+          }
+        }
+        Component {
+          Type          ZeroOrderHold
+          Name          "Zero-Order\nHold1"
+          Show          off
+          Position      [365, 220]
+          Direction     down
+          Flipped       off
+          LabelPosition west
+          Parameter {
+            Variable      "Ts"
+            Value         "Tn"
+            Show          off
+          }
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "V_dc1"
+          SrcTerminal   2
+          Points        [75, 240; 175, 240]
+          Branch {
+            DstComponent  "IGBTD6"
+            DstTerminal   2
+          }
+          Branch {
+            Points        [305, 240]
+            DstComponent  "IGBTD7"
+            DstTerminal   2
+          }
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "From4"
+          SrcTerminal   1
+          DstComponent  "IGBTD4"
+          DstTerminal   3
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "From5"
+          SrcTerminal   1
+          DstComponent  "IGBTD6"
+          DstTerminal   3
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "From6"
+          SrcTerminal   1
+          DstComponent  "IGBTD5"
+          DstTerminal   3
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "From7"
+          SrcTerminal   1
+          DstComponent  "IGBTD7"
+          DstTerminal   3
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "IGBTD6"
+          SrcTerminal   1
+          Points        [175, 175]
+          Branch {
+            Points        [175, 160]
+            Branch {
+              DstComponent  "IGBTD4"
+              DstTerminal   2
+            }
+            Branch {
+              DstComponent  "L1"
+              DstTerminal   1
+            }
+          }
+          Branch {
+            DstComponent  "Vm2"
+            DstTerminal   1
+          }
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "IGBTD5"
+          SrcTerminal   2
+          Points        [305, 175]
+          Branch {
+            DstComponent  "IGBTD7"
+            DstTerminal   1
+          }
+          Branch {
+            DstComponent  "Vm2"
+            DstTerminal   2
+          }
+          Branch {
+            DstComponent  "Am2"
+            DstTerminal   2
+          }
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "V_dc1"
+          SrcTerminal   1
+          Points        [75, 110; 175, 110]
+          Branch {
+            DstComponent  "IGBTD4"
+            DstTerminal   1
+          }
+          Branch {
+            DstComponent  "IGBTD5"
+            DstTerminal   1
+          }
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "L1"
+          SrcTerminal   2
+          DstComponent  "R1"
+          DstTerminal   2
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "L2"
+          SrcTerminal   2
+          DstComponent  "R2"
+          DstTerminal   2
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "V"
+          SrcTerminal   1
+          Points        [550, 130]
+          Branch {
+            Points        [495, 130]
+            DstComponent  "R1"
+            DstTerminal   1
+          }
+          Branch {
+            Points        [670, 130]
+            DstComponent  "Vm1"
+            DstTerminal   1
+          }
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "V"
+          SrcTerminal   2
+          Points        [550, 210]
+          Branch {
+            Points        [495, 210]
+            DstComponent  "R2"
+            DstTerminal   1
+          }
+          Branch {
+            Points        [670, 210]
+            DstComponent  "Vm1"
+            DstTerminal   2
+          }
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "Am2"
+          SrcTerminal   1
+          DstComponent  "L2"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "vg_sinal"
+          SrcTerminal   1
+          DstComponent  "V"
+          DstTerminal   3
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Am2"
+          SrcTerminal   3
+          DstComponent  "Zero-Order\nHold1"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Zero-Order\nHold1"
+          SrcTerminal   2
+          DstComponent  "iL"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Vm1"
+          SrcTerminal   3
+          DstComponent  "Zero-Order\nHold"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Zero-Order\nHold"
+          SrcTerminal   2
+          DstComponent  "vg_medido"
+          DstTerminal   1
+        }
+      }
+    }
+    Component {
+      Type          From
+      Name          "From5"
+      Show          off
+      Position      [790, 445]
+      Direction     down
+      Flipped       off
+      LabelPosition west
+      Parameter {
+        Variable      "Tag"
+        Value         "vg"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "From4"
+      Show          off
+      Position      [640, 490]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "iL_MIL"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          Subsystem
+      Name          "PWM"
+      Show          on
+      Position      [865, 500]
+      Direction     up
+      Flipped       off
+      LabelPosition north
+      Frame         [-20, -40; 20, 40]
+      SampleTime    "-1"
+      CodeGenDiscretizationMethod "2"
+      CodeGenTarget "Generic"
+      MaskDisplayLang "2"
+      MaskIconFrame on
+      MaskIconOpaque off
+      MaskIconRotates on
+      Terminal {
+        Type          Output
+        Position      [24, -30]
+        Direction     right
+      }
+      Terminal {
+        Type          Output
+        Position      [24, -10]
+        Direction     right
+      }
+      Terminal {
+        Type          Output
+        Position      [24, 10]
+        Direction     right
+      }
+      Terminal {
+        Type          Output
+        Position      [24, 30]
+        Direction     right
+      }
+      Terminal {
+        Type          Input
+        Position      [-20, 5]
         Direction     left
       }
       Schematic {
         Location      [363, 120; 844, 470]
-        ZoomFactor    1.49863
-        SliderPosition [104, 2]
+        ZoomFactor    1.14436
+        SliderPosition [72, 0]
         ShowBrowser   off
         BrowserWidth  100
         Component {
@@ -4256,850 +5708,16 @@ Plecs {
       }
     }
     Component {
-      Type          Scope
-      Name          "Scope"
+      Type          Goto
+      Name          "Goto12"
       Show          off
-      Position      [415, 280]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Location      [0, 27; 1366, 766]
-      State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
-"G0AQQByAGUAYQAAAAAA/////wAAADYA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
-"///wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABoAP///wAAAAMAAAVWAAAAYvw"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQBAAAAAAAABVYAAABQAP///wAABVYAAAJiAAAA"
-"BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
-"AAAAA=="
-      SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":157,\"Labels\":[\""
-"Max\"],\"VisualIdxs\":[6]}"
-      PlotPalettes  "AAAAAQAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
-      Axes          "1"
-      TimeRange     "0.0"
-      ScrollingMode "1"
-      SingleTimeAxis "1"
-      Open          "0"
-      Ts            "-1"
-      SampleLimit   "0"
-      XAxisLabel    "Time / s"
-      ShowLegend    "1"
-      Axis {
-        Name          ""
-        AutoScale     1
-        MinValue      0
-        MaxValue      1
-        Signals       {}
-        SignalTypes   [ ]
-        Untangle      0
-        KeepBaseline  off
-        BaselineValue 0
-      }
-      Fourier {
-        SingleXAxis       on
-        AxisLabel         "Frequency / Hz"
-        Scaling           0
-        PhaseDisplay      0
-        ShowFourierLegend off
-        Axis {
-          Name          ""
-          AutoScale     1
-          MinValue      0
-          MaxValue      1
-          Signals       {}
-          Untangle      0
-          KeepBaseline  off
-          BaselineValue 0
-        }
-      }
-    }
-    Component {
-      Type          Reference
-      SrcComponent  "Components/Control/Filters/Total Harmonic\\nDistortion"
-      Name          "Total Harmonic\nDistortion"
-      Show          off
-      Position      [415, 320]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Frame         [-15, -15; 15, 15]
-      Parameter {
-        Variable      "ts"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "fs"
-        Value         "60"
-        Show          off
-      }
-      Terminal {
-        Type          Input
-        Position      [-15, 0]
-        Direction     left
-      }
-      Terminal {
-        Type          Output
-        Position      [19, 0]
-        Direction     right
-      }
-    }
-    Component {
-      Type          Display
-      Name          "Display"
-      Show          off
-      Position      [495, 320]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Frame         [-31, -11; 31, 11]
-      Parameter {
-        Variable      "Notation"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "Precision"
-        Value         "5"
-        Show          off
-      }
-    }
-    Component {
-      Type          ZeroOrderHold
-      Name          "Zero-Order\nHold5"
-      Show          off
-      Position      [1015, 680]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "Ts"
-        Value         "Tn"
-        Show          off
-      }
-    }
-    Component {
-      Type          Reference
-      SrcComponent  "Components/Control/Filters/Total Harmonic\\nDistortion"
-      Name          "Total Harmonic\nDistortion1"
-      Show          off
-      Position      [1165, 600]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Frame         [-15, -15; 15, 15]
-      Parameter {
-        Variable      "ts"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "fs"
-        Value         "60"
-        Show          off
-      }
-      Terminal {
-        Type          Input
-        Position      [-15, 0]
-        Direction     left
-      }
-      Terminal {
-        Type          Output
-        Position      [19, 0]
-        Direction     right
-      }
-    }
-    Component {
-      Type          Display
-      Name          "Display1"
-      Show          off
-      Position      [1245, 600]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Frame         [-31, -11; 31, 11]
-      Parameter {
-        Variable      "Notation"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "Precision"
-        Value         "5"
-        Show          off
-      }
-    }
-    Component {
-      Type          Comparator
-      Name          "Comparator"
-      Show          on
-      Position      [1415, 295]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-    }
-    Component {
-      Type          TriangleGenerator
-      Name          "Triangular Wave"
-      Show          on
-      Position      [1320, 355]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "Min"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "Max"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "f"
-        Value         "fs"
-        Show          on
-      }
-      Parameter {
-        Variable      "DutyCycle"
-        Value         "0.5"
-        Show          off
-      }
-      Parameter {
-        Variable      "Delay"
-        Value         "0"
-        Show          off
-      }
-    }
-    Component {
-      Type          CScript
-      Name          "C-Script"
-      Show          on
-      Position      [1320, 290]
-      Direction     up
-      Flipped       on
-      LabelPosition north
-      Parameter {
-        Variable      "DialogGeometry"
-        Value         "[444 202 458 320]"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumInputs"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumOutputs"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumContStates"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumDiscStates"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumZCSignals"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "DirectFeedthrough"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "Ts"
-        Value         "1/20e3"
-        Show          off
-      }
-      Parameter {
-        Variable      "TerminalBasedSampleTimes"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "Parameters"
-        Value         "\"COM6\""
-        Show          off
-      }
-      Parameter {
-        Variable      "LangStandard"
-        Value         "2"
-        Show          off
-      }
-      Parameter {
-        Variable      "GnuExtensions"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "RuntimeCheck"
-        Value         "2"
-        Show          off
-      }
-      Parameter {
-        Variable      "HighlightLevel"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "Declarations"
-        Value         "#include <math.h>\n"
-"#include <windows.h>\n"
-"#include <stdio.h>\n"
-"HANDLE serialHandle;\n"
-        Show          off
-      }
-      Parameter {
-        Variable      "StartFcn"
-        Value         "char fullPath[20]; // Buffer para armazenar o caminho c"
-"ompleto, como \"\\\\\\\\.\\\\COM4\"\n"
-"snprintf(fullPath, sizeof(fullPath), \"\\\\\\\\.\\\\%s\", ParamStringData(0))"
-"; \n"
-"serialHandle = CreateFile(fullPath, GENERIC_READ | GENERIC_WRITE, 0, 0, OPEN_"
-"EXISTING, FILE_ATTRIBUTE_NORMAL, 0);\n"
-"// Do some basic settings\n"
-"DCB serialParams = { 0 };\n"
-"serialParams.DCBlength = sizeof(serialParams);\n"
-"GetCommState(serialHandle, &serialParams);\n"
-"serialParams.BaudRate = 115200;\n"
-"serialParams.ByteSize = 8;\n"
-"serialParams.StopBits = ONESTOPBIT;\n"
-"serialParams.Parity = NOPARITY;\n"
-"SetCommState(serialHandle, &serialParams);"
-        Show          off
-      }
-      Parameter {
-        Variable      "OutputFcn"
-        Value         "float vo = InputSignal(0,0),duty;\n"
-"WriteFile(serialHandle,&vo,4,NULL,NULL);\n"
-"ReadFile(serialHandle,&duty,4,NULL,NULL);\n"
-"OutputSignal(0,0) = duty;"
-        Show          off
-      }
-      Parameter {
-        Variable      "UpdateFcn"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "DerivativeFcn"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "TerminateFcn"
-        Value         "CloseHandle(serialHandle);"
-        Show          off
-      }
-      Parameter {
-        Variable      "StoreCustomStateFcn"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "RestoreCustomStateFcn"
-        Value         ""
-        Show          off
-      }
-    }
-    Component {
-      Type          ZeroOrderHold
-      Name          "Zero-Order\nHold2"
-      Show          on
-      Position      [1195, 290]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "Ts"
-        Value         "Tn"
-        Show          off
-      }
-    }
-    Component {
-      Type          CScript
-      Name          "C-Script1"
-      Show          on
-      Position      [525, 1060]
-      Direction     up
-      Flipped       on
-      LabelPosition north
-      Parameter {
-        Variable      "DialogGeometry"
-        Value         "[560 182 458 320]"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumInputs"
-        Value         "2"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumOutputs"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumContStates"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumDiscStates"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "NumZCSignals"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "DirectFeedthrough"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "Ts"
-        Value         "1/20e3"
-        Show          off
-      }
-      Parameter {
-        Variable      "TerminalBasedSampleTimes"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "Parameters"
-        Value         "\"COM6\""
-        Show          off
-      }
-      Parameter {
-        Variable      "LangStandard"
-        Value         "2"
-        Show          off
-      }
-      Parameter {
-        Variable      "GnuExtensions"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "RuntimeCheck"
-        Value         "2"
-        Show          off
-      }
-      Parameter {
-        Variable      "HighlightLevel"
-        Value         "0"
-        Show          off
-      }
-      Parameter {
-        Variable      "Declarations"
-        Value         "#include <math.h>\n"
-"#include <windows.h>\n"
-"#include <stdio.h>\n"
-"HANDLE serialHandle;\n"
-        Show          off
-      }
-      Parameter {
-        Variable      "StartFcn"
-        Value         "char fullPath[20]; // Buffer para armazenar o caminho c"
-"ompleto, como \"\\\\\\\\.\\\\COM4\"\n"
-"snprintf(fullPath, sizeof(fullPath), \"\\\\\\\\.\\\\%s\", ParamStringData(0))"
-"; \n"
-"serialHandle = CreateFile(fullPath, GENERIC_READ | GENERIC_WRITE, 0, 0, OPEN_"
-"EXISTING, FILE_ATTRIBUTE_NORMAL, 0);\n"
-"// Do some basic settings\n"
-"DCB serialParams = { 0 };\n"
-"serialParams.DCBlength = sizeof(serialParams);\n"
-"GetCommState(serialHandle, &serialParams);\n"
-"serialParams.BaudRate = 115200;\n"
-"serialParams.ByteSize = 8;\n"
-"serialParams.StopBits = ONESTOPBIT;\n"
-"serialParams.Parity = NOPARITY;\n"
-"SetCommState(serialHandle, &serialParams);"
-        Show          off
-      }
-      Parameter {
-        Variable      "OutputFcn"
-        Value         "float iL = InputSignal(0,0),duty;\n"
-"float vg = InputSignal(0,1);\n"
-"WriteFile(serialHandle,&iL,4,NULL,NULL);\n"
-"WriteFile(serialHandle,&vg,4,NULL,NULL);\n"
-"ReadFile(serialHandle,&duty,4,NULL,NULL);\n"
-"OutputSignal(0,0) = duty;"
-        Show          off
-      }
-      Parameter {
-        Variable      "UpdateFcn"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "DerivativeFcn"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "TerminateFcn"
-        Value         "CloseHandle(serialHandle);"
-        Show          off
-      }
-      Parameter {
-        Variable      "StoreCustomStateFcn"
-        Value         ""
-        Show          off
-      }
-      Parameter {
-        Variable      "RestoreCustomStateFcn"
-        Value         ""
-        Show          off
-      }
-    }
-    Component {
-      Type          Scope
-      Name          "Scope2"
-      Show          on
-      Position      [760, 985]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Location      [363, 120; 713, 545]
-      State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
-"G0AQQByAGUAYQAAAAAA/////wAAADYA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
-"///wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABoAP///wAAAAMAAAAAAAAAAPw"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABQAP///wAAAV4AAAGOAAAA"
-"BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
-"AAAAA=="
-      SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":110,\"Labels\":[],"
-"\"VisualIdxs\":[]}"
-      PlotPalettes  "AAAAAQAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
-      Axes          "1"
-      TimeRange     "0.0"
-      ScrollingMode "1"
-      SingleTimeAxis "1"
-      Open          "0"
-      Ts            "-1"
-      SampleLimit   "0"
-      XAxisLabel    "Time / s"
-      ShowLegend    "1"
-      Axis {
-        Name          ""
-        AutoScale     1
-        MinValue      0
-        MaxValue      1
-        Signals       {}
-        SignalTypes   [ ]
-        Untangle      0
-        KeepBaseline  off
-        BaselineValue 0
-      }
-      Fourier {
-        SingleXAxis       on
-        AxisLabel         "Frequency / Hz"
-        Scaling           0
-        PhaseDisplay      0
-        ShowFourierLegend off
-        Axis {
-          Name          ""
-          AutoScale     1
-          MinValue      0
-          MaxValue      1
-          Signals       {}
-          Untangle      0
-          KeepBaseline  off
-          BaselineValue 0
-        }
-      }
-    }
-    Component {
-      Type          Scope
-      Name          "Scope3"
-      Show          on
-      Position      [515, 970]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Location      [842, 95; 1192, 484]
-      State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
-"G0AQQByAGUAYQAAAAAA/////wAAADYA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
-"///wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABoAP///wAAAAMAAAAAAAAAAPw"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABQAP///wAAAV4AAAFqAAAA"
-"BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
-"AAAAA=="
-      SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":153,\"Labels\":[],"
-"\"VisualIdxs\":[]}"
-      PlotPalettes  "AAAAAQAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
-      Axes          "1"
-      TimeRange     "0.0"
-      ScrollingMode "1"
-      SingleTimeAxis "1"
-      Open          "0"
-      Ts            "-1"
-      SampleLimit   "0"
-      XAxisLabel    "Time / s"
-      ShowLegend    "1"
-      Axis {
-        Name          ""
-        AutoScale     1
-        MinValue      0
-        MaxValue      1
-        Signals       {}
-        SignalTypes   [ ]
-        Untangle      0
-        KeepBaseline  off
-        BaselineValue 0
-      }
-      Fourier {
-        SingleXAxis       on
-        AxisLabel         "Frequency / Hz"
-        Scaling           0
-        PhaseDisplay      0
-        ShowFourierLegend off
-        Axis {
-          Name          ""
-          AutoScale     1
-          MinValue      0
-          MaxValue      1
-          Signals       {}
-          Untangle      0
-          KeepBaseline  off
-          BaselineValue 0
-        }
-      }
-    }
-    Component {
-      Type          Scope
-      Name          "Scope4"
-      Show          on
-      Position      [855, 985]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Location      [363, 120; 713, 383]
-      State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
-"G0AQQByAGUAYQAAAAAA/////wAAADYA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
-"///wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABoAP///wAAAAMAAAAAAAAAAPw"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABQAP///wAAAV4AAADsAAAA"
-"BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
-"AAAAA=="
-      SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":174,\"Labels\":[],"
-"\"VisualIdxs\":[]}"
-      PlotPalettes  "AAAAAQAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
-      Axes          "1"
-      TimeRange     "0.0"
-      ScrollingMode "1"
-      SingleTimeAxis "1"
-      Open          "0"
-      Ts            "-1"
-      SampleLimit   "0"
-      XAxisLabel    "Time / s"
-      ShowLegend    "1"
-      Axis {
-        Name          ""
-        AutoScale     1
-        MinValue      0
-        MaxValue      1
-        Signals       {}
-        SignalTypes   [ ]
-        Untangle      0
-        KeepBaseline  off
-        BaselineValue 0
-      }
-      Fourier {
-        SingleXAxis       on
-        AxisLabel         "Frequency / Hz"
-        Scaling           0
-        PhaseDisplay      0
-        ShowFourierLegend off
-        Axis {
-          Name          ""
-          AutoScale     1
-          MinValue      0
-          MaxValue      1
-          Signals       {}
-          Untangle      0
-          KeepBaseline  off
-          BaselineValue 0
-        }
-      }
-    }
-    Component {
-      Type          Scope
-      Name          "Scope5"
-      Show          on
-      Position      [870, 1030]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Location      [363, 120; 713, 356]
-      State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
-"G0AQQByAGUAYQAAAAAA/////wAAADYA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
-"///wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABoAP///wAAAAMAAAAAAAAAAPw"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABSAP///wAAAV4AAADRAAAA"
-"BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
-"AAAAA=="
-      SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":158,\"Labels\":[],"
-"\"VisualIdxs\":[]}"
-      PlotPalettes  "AAAAAQAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
-      Axes          "1"
-      TimeRange     "0.0"
-      ScrollingMode "1"
-      SingleTimeAxis "1"
-      Open          "0"
-      Ts            "-1"
-      SampleLimit   "0"
-      XAxisLabel    "Time / s"
-      ShowLegend    "1"
-      Axis {
-        Name          ""
-        AutoScale     1
-        MinValue      0
-        MaxValue      1
-        Signals       {}
-        SignalTypes   [ ]
-        Untangle      0
-        KeepBaseline  off
-        BaselineValue 0
-      }
-      Fourier {
-        SingleXAxis       on
-        AxisLabel         "Frequency / Hz"
-        Scaling           0
-        PhaseDisplay      0
-        ShowFourierLegend off
-        Axis {
-          Name          ""
-          AutoScale     1
-          MinValue      0
-          MaxValue      1
-          Signals       {}
-          Untangle      0
-          KeepBaseline  off
-          BaselineValue 0
-        }
-      }
-    }
-    Component {
-      Type          Display
-      Name          "Display2"
-      Show          off
-      Position      [785, 1120]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Frame         [-56, -11; 56, 11]
-      Parameter {
-        Variable      "Notation"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "Precision"
-        Value         "8"
-        Show          off
-      }
-    }
-    Component {
-      Type          Saturation
-      Name          "Saturation"
-      Show          on
-      Position      [605, 1060]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "UpperLimit"
-        Value         "1"
-        Show          off
-      }
-      Parameter {
-        Variable      "LowerLimit"
-        Value         "-1"
-        Show          off
-      }
-    }
-    Component {
-      Type          Scope
-      Name          "Scope6"
-      Show          on
-      Position      [630, 1105]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Location      [448, 168; 798, 503]
-      State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
-"G0AQQByAGUAYQAAAAAA/////wAAADYA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
-"///wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABoAP///wAAAAMAAAAAAAAAAPw"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABQAP///wAAAV4AAAE0AAAA"
-"BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
-"AAAAA=="
-      SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":110,\"Labels\":[],"
-"\"VisualIdxs\":[]}"
-      PlotPalettes  "AAAAAQAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
-      Axes          "1"
-      TimeRange     "0.0"
-      ScrollingMode "1"
-      SingleTimeAxis "1"
-      Open          "0"
-      Ts            "-1"
-      SampleLimit   "0"
-      XAxisLabel    "Time / s"
-      ShowLegend    "1"
-      Axis {
-        Name          ""
-        AutoScale     1
-        MinValue      0
-        MaxValue      1
-        Signals       {}
-        SignalTypes   [ ]
-        Untangle      0
-        KeepBaseline  off
-        BaselineValue 0
-      }
-      Fourier {
-        SingleXAxis       on
-        AxisLabel         "Frequency / Hz"
-        Scaling           0
-        PhaseDisplay      0
-        ShowFourierLegend off
-        Axis {
-          Name          ""
-          AutoScale     1
-          MinValue      0
-          MaxValue      1
-          Signals       {}
-          Untangle      0
-          KeepBaseline  off
-          BaselineValue 0
-        }
-      }
-    }
-    Component {
-      Type          From
-      Name          "From"
-      Show          off
-      Position      [400, 1040]
+      Position      [915, 470]
       Direction     right
       Flipped       off
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "iL"
+        Value         "ST5"
         Show          off
       }
       Parameter {
@@ -5109,35 +5727,21 @@ Plecs {
       }
       Parameter {
         Variable      "NoMatchingCounterpartAction"
-        Value         "1"
-        Show          off
-      }
-    }
-    Component {
-      Type          SignalMux
-      Name          "Mux1"
-      Show          off
-      Position      [435, 1060]
-      Direction     right
-      Flipped       off
-      LabelPosition south
-      Parameter {
-        Variable      "Width"
         Value         "2"
         Show          off
       }
     }
     Component {
-      Type          From
-      Name          "From3"
+      Type          Goto
+      Name          "Goto13"
       Show          off
-      Position      [400, 1080]
+      Position      [915, 490]
       Direction     right
       Flipped       off
       LabelPosition south
       Parameter {
         Variable      "Tag"
-        Value         "vg"
+        Value         "ST6"
         Show          off
       }
       Parameter {
@@ -5147,265 +5751,718 @@ Plecs {
       }
       Parameter {
         Variable      "NoMatchingCounterpartAction"
+        Value         "2"
+        Show          off
+      }
+    }
+    Component {
+      Type          Goto
+      Name          "Goto14"
+      Show          off
+      Position      [915, 510]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "ST7"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
         Value         "1"
         Show          off
       }
-    }
-    Component {
-      Type          ManualSignalSwitch
-      Name          "Manual Switch"
-      Show          on
-      Position      [320, 1130]
-      Direction     right
-      Flipped       off
-      LabelPosition south
       Parameter {
-        Variable      "SwitchState"
+        Variable      "NoMatchingCounterpartAction"
         Value         "2"
         Show          off
       }
     }
     Component {
-      Type          SignalMux
-      Name          "Mux7"
+      Type          Goto
+      Name          "Goto15"
       Show          off
-      Position      [1275, 940]
+      Position      [915, 530]
       Direction     right
       Flipped       off
       LabelPosition south
       Parameter {
-        Variable      "Width"
+        Variable      "Tag"
+        Value         "ST8"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
         Value         "2"
         Show          off
       }
     }
     Component {
-      Type          Scope
-      Name          "Scope8"
+      Type          Subsystem
+      Name          base64 "SW52ZXJzb3IgTW9ub2bDoXNpY28KTUlM"
       Show          on
-      Position      [1315, 940]
-      Direction     up
-      Flipped       off
-      LabelPosition south
-      Location      [803, 224; 1153, 469]
-      State         "AAAA/wAAAAD9AAAAAgAAAAEAAAAAAAAAAPwCAAAAA/sAAAAQAFoAbwBvA"
-"G0AQQByAGUAYQAAAAAA/////wAAADYA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
-"///wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAAP////8AAABoAP///wAAAAMAAAAAAAAAAPw"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAP////8AAABQAP///wAAAV4AAADaAAAA"
-"BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
-"AAAAA=="
-      SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":153,\"Labels\":[],"
-"\"VisualIdxs\":[]}"
-      PlotPalettes  "AAAAAQAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
-      Axes          "1"
-      TimeRange     "0.0"
-      ScrollingMode "1"
-      SingleTimeAxis "1"
-      Open          "1"
-      Ts            "-1"
-      SampleLimit   "0"
-      XAxisLabel    "Time / s"
-      ShowLegend    "1"
-      Axis {
-        Name          ""
-        AutoScale     1
-        MinValue      0
-        MaxValue      1
-        Signals       {}
-        SignalTypes   [ ]
-        Untangle      0
-        KeepBaseline  off
-        BaselineValue 0
+      Position      [700, 330]
+      Direction     down
+      Flipped       on
+      LabelPosition north
+      Frame         [-50, -45; 50, 45]
+      SampleTime    "-1"
+      CodeGenDiscretizationMethod "2"
+      CodeGenTarget "Generic"
+      MaskDisplayLang "2"
+      MaskIconFrame on
+      MaskIconOpaque off
+      MaskIconRotates on
+      Terminal {
+        Type          Input
+        Position      [50, 20]
+        Direction     right
       }
-      Fourier {
-        SingleXAxis       on
-        AxisLabel         "Frequency / Hz"
-        Scaling           0
-        PhaseDisplay      0
-        ShowFourierLegend off
-        Axis {
-          Name          ""
-          AutoScale     1
-          MinValue      0
-          MaxValue      1
-          Signals       {}
-          Untangle      0
-          KeepBaseline  off
-          BaselineValue 0
+      Terminal {
+        Type          Output
+        Position      [-54, 5]
+        Direction     left
+      }
+      Schematic {
+        Location      [694, 542; 1522, 843]
+        ZoomFactor    0.873846
+        SliderPosition [0, 0]
+        ShowBrowser   off
+        BrowserWidth  100
+        Component {
+          Type          DCVoltageSource
+          Name          "V_dc1"
+          Show          on
+          Position      [75, 165]
+          Direction     down
+          Flipped       on
+          LabelPosition east
+          Parameter {
+            Variable      "V"
+            Value         "Vdc"
+            Show          off
+          }
         }
-      }
-    }
-    Connection {
-      Type          Wire
-      SrcComponent  "V_dc1"
-      SrcTerminal   2
-      Points        [60, 235; 160, 235]
-      Branch {
-        DstComponent  "IGBTD6"
-        DstTerminal   2
-      }
-      Branch {
-        Points        [290, 235]
-        DstComponent  "IGBTD7"
-        DstTerminal   2
-      }
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "From4"
-      SrcTerminal   1
-      DstComponent  "IGBTD4"
-      DstTerminal   3
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "From5"
-      SrcTerminal   1
-      DstComponent  "IGBTD6"
-      DstTerminal   3
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "From6"
-      SrcTerminal   1
-      DstComponent  "IGBTD5"
-      DstTerminal   3
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "From7"
-      SrcTerminal   1
-      DstComponent  "IGBTD7"
-      DstTerminal   3
-    }
-    Connection {
-      Type          Wire
-      SrcComponent  "IGBTD6"
-      SrcTerminal   1
-      Points        [160, 170]
-      Branch {
-        Points        [160, 155]
-        Branch {
+        Component {
+          Type          IgbtWithDiode
+          Name          "IGBTD4"
+          Show          off
+          Position      [175, 130]
+          Direction     up
+          Flipped       off
+          LabelPosition east
+          Parameter {
+            Variable      "s_init"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "thermal"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "Rth"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "T_init"
+            Value         ""
+            Show          off
+          }
+        }
+        Component {
+          Type          IgbtWithDiode
+          Name          "IGBTD5"
+          Show          off
+          Position      [305, 130]
+          Direction     up
+          Flipped       off
+          LabelPosition east
+          Parameter {
+            Variable      "s_init"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "thermal"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "Rth"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "T_init"
+            Value         ""
+            Show          off
+          }
+        }
+        Component {
+          Type          IgbtWithDiode
+          Name          "IGBTD6"
+          Show          off
+          Position      [175, 205]
+          Direction     up
+          Flipped       off
+          LabelPosition east
+          Parameter {
+            Variable      "s_init"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "thermal"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "Rth"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "T_init"
+            Value         ""
+            Show          off
+          }
+        }
+        Component {
+          Type          IgbtWithDiode
+          Name          "IGBTD7"
+          Show          off
+          Position      [305, 205]
+          Direction     up
+          Flipped       off
+          LabelPosition east
+          Parameter {
+            Variable      "s_init"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "thermal"
+            Value         ""
+            Show          off
+          }
+          Parameter {
+            Variable      "Rth"
+            Value         "0"
+            Show          off
+          }
+          Parameter {
+            Variable      "T_init"
+            Value         ""
+            Show          off
+          }
+        }
+        Component {
+          Type          From
+          Name          "From4"
+          Show          off
+          Position      [120, 130]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Tag"
+            Value         "ST5"
+            Show          off
+          }
+          Parameter {
+            Variable      "Visibility"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "NoMatchingCounterpartAction"
+            Value         "1"
+            Show          off
+          }
+        }
+        Component {
+          Type          From
+          Name          "From5"
+          Show          off
+          Position      [120, 205]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Tag"
+            Value         "ST6"
+            Show          off
+          }
+          Parameter {
+            Variable      "Visibility"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "NoMatchingCounterpartAction"
+            Value         "1"
+            Show          off
+          }
+        }
+        Component {
+          Type          From
+          Name          "From6"
+          Show          off
+          Position      [260, 130]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Tag"
+            Value         "ST7"
+            Show          off
+          }
+          Parameter {
+            Variable      "Visibility"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "NoMatchingCounterpartAction"
+            Value         "1"
+            Show          off
+          }
+        }
+        Component {
+          Type          From
+          Name          "From7"
+          Show          off
+          Position      [260, 205]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "Tag"
+            Value         "ST8"
+            Show          off
+          }
+          Parameter {
+            Variable      "Visibility"
+            Value         "1"
+            Show          off
+          }
+          Parameter {
+            Variable      "NoMatchingCounterpartAction"
+            Value         "1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Voltmeter
+          Name          "Vm2"
+          Show          on
+          Position      [235, 175]
+          Direction     right
+          Flipped       on
+          LabelPosition north
+        }
+        Component {
+          Type          Inductor
+          Name          "L1"
+          Show          off
+          Position      [420, 160]
+          Direction     left
+          Flipped       off
+          LabelPosition north
+          Parameter {
+            Variable      "L"
+            Value         "L"
+            Show          off
+          }
+          Parameter {
+            Variable      "i_init"
+            Value         "0"
+            Show          off
+          }
+        }
+        Component {
+          Type          Resistor
+          Name          "R1"
+          Show          off
+          Position      [475, 160]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "R"
+            Value         "R"
+            Show          off
+          }
+        }
+        Component {
+          Type          Inductor
+          Name          "L2"
+          Show          off
+          Position      [420, 175]
+          Direction     left
+          Flipped       off
+          LabelPosition north
+          Parameter {
+            Variable      "L"
+            Value         "L"
+            Show          off
+          }
+          Parameter {
+            Variable      "i_init"
+            Value         "0"
+            Show          off
+          }
+        }
+        Component {
+          Type          Resistor
+          Name          "R2"
+          Show          off
+          Position      [475, 175]
+          Direction     right
+          Flipped       off
+          LabelPosition south
+          Parameter {
+            Variable      "R"
+            Value         "R"
+            Show          off
+          }
+        }
+        Component {
+          Type          VoltageSource
+          Name          "V"
+          Show          on
+          Position      [550, 175]
+          Direction     up
+          Flipped       off
+          LabelPosition west
+          Parameter {
+            Variable      "DiscretizationBehavior"
+            Value         "2"
+            Show          off
+          }
+          Parameter {
+            Variable      "StateSpaceInlining"
+            Value         "1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Voltmeter
+          Name          "Vm1"
+          Show          off
+          Position      [670, 175]
+          Direction     up
+          Flipped       off
+          LabelPosition west
+        }
+        Component {
+          Type          Ammeter
+          Name          "Am2"
+          Show          off
+          Position      [365, 175]
+          Direction     right
+          Flipped       off
+          LabelPosition north
+        }
+        Component {
+          Type          Input
+          Name          "vg_sinal"
+          Show          on
+          Position      [615, 175]
+          Direction     left
+          Flipped       off
+          LabelPosition north
+          Parameter {
+            Variable      "Index"
+            Value         "1"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Component {
+          Type          Output
+          Name          "iL"
+          Show          on
+          Position      [365, 285]
+          Direction     up
+          Flipped       on
+          LabelPosition east
+          Parameter {
+            Variable      "Index"
+            Value         "2"
+            Show          on
+          }
+          Parameter {
+            Variable      "Width"
+            Value         "-1"
+            Show          off
+          }
+        }
+        Component {
+          Type          ZeroOrderHold
+          Name          "Zero-Order\nHold1"
+          Show          off
+          Position      [365, 220]
+          Direction     down
+          Flipped       off
+          LabelPosition west
+          Parameter {
+            Variable      "Ts"
+            Value         "Tn"
+            Show          off
+          }
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "V_dc1"
+          SrcTerminal   2
+          Points        [75, 240; 175, 240]
+          Branch {
+            DstComponent  "IGBTD6"
+            DstTerminal   2
+          }
+          Branch {
+            Points        [305, 240]
+            DstComponent  "IGBTD7"
+            DstTerminal   2
+          }
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "From4"
+          SrcTerminal   1
           DstComponent  "IGBTD4"
+          DstTerminal   3
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "From5"
+          SrcTerminal   1
+          DstComponent  "IGBTD6"
+          DstTerminal   3
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "From6"
+          SrcTerminal   1
+          DstComponent  "IGBTD5"
+          DstTerminal   3
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "From7"
+          SrcTerminal   1
+          DstComponent  "IGBTD7"
+          DstTerminal   3
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "IGBTD6"
+          SrcTerminal   1
+          Points        [175, 175]
+          Branch {
+            Points        [175, 160]
+            Branch {
+              DstComponent  "IGBTD4"
+              DstTerminal   2
+            }
+            Branch {
+              DstComponent  "L1"
+              DstTerminal   1
+            }
+          }
+          Branch {
+            DstComponent  "Vm2"
+            DstTerminal   1
+          }
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "IGBTD5"
+          SrcTerminal   2
+          Points        [305, 175]
+          Branch {
+            DstComponent  "IGBTD7"
+            DstTerminal   1
+          }
+          Branch {
+            DstComponent  "Vm2"
+            DstTerminal   2
+          }
+          Branch {
+            DstComponent  "Am2"
+            DstTerminal   2
+          }
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "V_dc1"
+          SrcTerminal   1
+          Points        [75, 110; 175, 110]
+          Branch {
+            DstComponent  "IGBTD4"
+            DstTerminal   1
+          }
+          Branch {
+            DstComponent  "IGBTD5"
+            DstTerminal   1
+          }
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "L1"
+          SrcTerminal   2
+          DstComponent  "R1"
           DstTerminal   2
         }
-        Branch {
-          DstComponent  "L1"
+        Connection {
+          Type          Wire
+          SrcComponent  "L2"
+          SrcTerminal   2
+          DstComponent  "R2"
+          DstTerminal   2
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "V"
+          SrcTerminal   1
+          Points        [550, 130]
+          Branch {
+            Points        [495, 130]
+            DstComponent  "R1"
+            DstTerminal   1
+          }
+          Branch {
+            Points        [670, 130]
+            DstComponent  "Vm1"
+            DstTerminal   1
+          }
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "V"
+          SrcTerminal   2
+          Points        [550, 210]
+          Branch {
+            Points        [495, 210]
+            DstComponent  "R2"
+            DstTerminal   1
+          }
+          Branch {
+            Points        [670, 210]
+            DstComponent  "Vm1"
+            DstTerminal   2
+          }
+        }
+        Connection {
+          Type          Wire
+          SrcComponent  "Am2"
+          SrcTerminal   1
+          DstComponent  "L2"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "vg_sinal"
+          SrcTerminal   1
+          DstComponent  "V"
+          DstTerminal   3
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Vm1"
+          SrcTerminal   3
+          Points        [700, 175]
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Am2"
+          SrcTerminal   3
+          DstComponent  "Zero-Order\nHold1"
+          DstTerminal   1
+        }
+        Connection {
+          Type          Signal
+          SrcComponent  "Zero-Order\nHold1"
+          SrcTerminal   2
+          DstComponent  "iL"
           DstTerminal   1
         }
       }
-      Branch {
-        DstComponent  "Vm2"
-        DstTerminal   1
+    }
+    Component {
+      Type          Goto
+      Name          "Goto4"
+      Show          off
+      Position      [785, 335]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "iL_MIL"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "2"
+        Show          off
       }
     }
-    Connection {
-      Type          Wire
-      SrcComponent  "IGBTD5"
-      SrcTerminal   2
-      Points        [290, 170]
-      Branch {
-        DstComponent  "IGBTD7"
-        DstTerminal   1
+    Component {
+      Type          From
+      Name          "From12"
+      Show          off
+      Position      [1130, 735]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "iL_MIL"
+        Show          off
       }
-      Branch {
-        DstComponent  "Vm2"
-        DstTerminal   2
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
       }
-      Branch {
-        DstComponent  "Am2"
-        DstTerminal   2
+      Parameter {
+        Variable      "NoMatchingCounterpartAction"
+        Value         "1"
+        Show          off
       }
-    }
-    Connection {
-      Type          Wire
-      SrcComponent  "V_dc1"
-      SrcTerminal   1
-      Points        [60, 105; 160, 105]
-      Branch {
-        DstComponent  "IGBTD4"
-        DstTerminal   1
-      }
-      Branch {
-        DstComponent  "IGBTD5"
-        DstTerminal   1
-      }
-    }
-    Connection {
-      Type          Wire
-      SrcComponent  "L1"
-      SrcTerminal   2
-      DstComponent  "R1"
-      DstTerminal   2
-    }
-    Connection {
-      Type          Wire
-      SrcComponent  "L2"
-      SrcTerminal   2
-      DstComponent  "R2"
-      DstTerminal   2
     }
     Connection {
       Type          Signal
-      SrcComponent  "PWM"
+      SrcComponent  "PIL"
       SrcTerminal   4
-      Points        [770, 1075; 770, 1090]
       DstComponent  "Goto11"
       DstTerminal   1
     }
     Connection {
       Type          Signal
-      SrcComponent  "PWM"
+      SrcComponent  "PIL"
       SrcTerminal   3
-      Points        [785, 1065]
       DstComponent  "Goto10"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Wire
-      SrcComponent  "V"
-      SrcTerminal   1
-      Points        [535, 125]
-      Branch {
-        Points        [480, 125]
-        DstComponent  "R1"
-        DstTerminal   1
-      }
-      Branch {
-        Points        [745, 125]
-        DstComponent  "Vm1"
-        DstTerminal   1
-      }
-    }
-    Connection {
-      Type          Wire
-      SrcComponent  "V"
-      SrcTerminal   2
-      Points        [535, 205]
-      Branch {
-        Points        [480, 205]
-        DstComponent  "R2"
-        DstTerminal   1
-      }
-      Branch {
-        Points        [745, 205]
-        DstComponent  "Vm1"
-        DstTerminal   2
-      }
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Mux4"
-      SrcTerminal   1
-      DstComponent  "Scope1"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Mux"
-      SrcTerminal   1
-      DstComponent  "Controle\ne\nPWM"
       DstTerminal   1
     }
     Connection {
@@ -5416,288 +6473,18 @@ Plecs {
       DstTerminal   1
     }
     Connection {
-      Type          Wire
-      SrcComponent  "Am2"
-      SrcTerminal   1
-      DstComponent  "L2"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Zero-Order\nHold1"
-      SrcTerminal   2
-      Points        [350, 280]
-      Branch {
-        Points        [350, 300]
-        Branch {
-          Points        [350, 320]
-          Branch {
-            Points        [350, 500]
-            Branch {
-              DstComponent  "Mux4"
-              DstTerminal   2
-            }
-            Branch {
-              DstComponent  "Controlador"
-              DstTerminal   3
-            }
-          }
-          Branch {
-            DstComponent  "Total Harmonic\nDistortion"
-            DstTerminal   1
-          }
-        }
-        Branch {
-          DstComponent  "Goto1"
-          DstTerminal   1
-        }
-      }
-      Branch {
-        DstComponent  "Scope"
-        DstTerminal   1
-      }
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Total Harmonic\nDistortion"
-      SrcTerminal   2
-      DstComponent  "Display"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Controle\ne\nPWM"
-      SrcTerminal   2
-      DstComponent  "Inversor"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Total Harmonic\nDistortion1"
-      SrcTerminal   2
-      DstComponent  "Display1"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Zero-Order\nHold5"
-      SrcTerminal   2
-      Points        [1055, 680]
-      Branch {
-        Points        [1055, 730]
-        Branch {
-          Points        [1055, 750; 570, 750; 570, 680]
-          DstComponent  "Mux"
-          DstTerminal   3
-        }
-        Branch {
-          DstComponent  "Mux6"
-          DstTerminal   3
-        }
-      }
-      Branch {
-        Points        [1055, 600]
-        DstComponent  "Total Harmonic\nDistortion1"
-        DstTerminal   1
-      }
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Vm1"
-      SrcTerminal   3
-      Points        [790, 170]
-      Branch {
-        DstComponent  "Zero-Order\nHold"
-        DstTerminal   1
-      }
-      Branch {
-        DstComponent  "Goto"
-        DstTerminal   1
-      }
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Zero-Order\nHold"
-      SrcTerminal   2
-      DstComponent  "Controlador"
-      DstTerminal   4
-    }
-    Connection {
       Type          Signal
       SrcComponent  "From1"
       SrcTerminal   1
-      Points        [630, 700; 630, 690]
-      DstComponent  "Mux"
-      DstTerminal   4
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Inversor"
-      SrcTerminal   2
-      DstComponent  "Zero-Order\nHold5"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Sine Wave1"
-      SrcTerminal   1
-      Points        [560, 170]
-      Branch {
-        DstComponent  "V"
-        DstTerminal   3
-      }
-      Branch {
-        Points        [560, 495]
-        DstComponent  "Scope1"
-        DstTerminal   2
-      }
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Triangular Wave"
-      SrcTerminal   1
-      Points        [1375, 355; 1375, 300]
-      DstComponent  "Comparator"
+      DstComponent  "SIL"
       DstTerminal   2
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "C-Script"
-      SrcTerminal   2
-      DstComponent  "Comparator"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Zero-Order\nHold2"
-      SrcTerminal   2
-      DstComponent  "C-Script"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "PWM"
-      SrcTerminal   1
-      Points        [770, 1045; 770, 1030; 780, 1030]
-      Branch {
-        DstComponent  "Goto8"
-        DstTerminal   1
-      }
-      Branch {
-        Points        [780, 985]
-        DstComponent  "Scope4"
-        DstTerminal   1
-      }
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "PWM"
-      SrcTerminal   2
-      Points        [785, 1055; 785, 1050]
-      Branch {
-        DstComponent  "Goto9"
-        DstTerminal   1
-      }
-      Branch {
-        Points        [820, 1050; 820, 1030]
-        DstComponent  "Scope5"
-        DstTerminal   1
-      }
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "C-Script1"
-      SrcTerminal   2
-      Points        [565, 1060]
-      Branch {
-        DstComponent  "Saturation"
-        DstTerminal   1
-      }
-      Branch {
-        Points        [565, 1105]
-        DstComponent  "Scope6"
-        DstTerminal   1
-      }
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Am2"
-      SrcTerminal   3
-      DstComponent  "Zero-Order\nHold1"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Mux1"
-      SrcTerminal   1
-      Points        [465, 1060]
-      Branch {
-        DstComponent  "C-Script1"
-        DstTerminal   1
-      }
-      Branch {
-        Points        [465, 970]
-        DstComponent  "Scope3"
-        DstTerminal   1
-      }
     }
     Connection {
       Type          Signal
       SrcComponent  "From3"
       SrcTerminal   1
-      Points        [415, 1080; 415, 1065]
-      DstComponent  "Mux1"
-      DstTerminal   3
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "From2"
-      SrcTerminal   1
-      Points        [1150, 695]
-      Branch {
-        Points        [1190, 695]
-        DstComponent  "Mux6"
-        DstTerminal   2
-      }
-      Branch {
-        Points        [1150, 935]
-        DstComponent  "Mux7"
-        DstTerminal   2
-      }
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Mux7"
-      SrcTerminal   1
-      DstComponent  "Scope8"
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  "Saturation"
-      SrcTerminal   2
-      Points        [685, 1060]
-      Branch {
-        DstComponent  "PWM"
-        DstTerminal   5
-      }
-      Branch {
-        Points        [685, 985; 705, 985]
-        Branch {
-          DstComponent  "Scope2"
-          DstTerminal   1
-        }
-        Branch {
-          Points        [705, 945]
-          DstComponent  "Mux7"
-          DstTerminal   3
-        }
-      }
-      Branch {
-        Points        [685, 1120]
-        DstComponent  "Display2"
-        DstTerminal   1
-      }
+      DstComponent  "PIL"
+      DstTerminal   5
     }
     Connection {
       Type          Signal
@@ -5709,41 +6496,171 @@ Plecs {
     }
     Connection {
       Type          Signal
+      SrcComponent  "From"
+      SrcTerminal   1
+      DstComponent  "PIL"
+      DstTerminal   6
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "PIL"
+      SrcTerminal   2
+      DstComponent  "Goto9"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "PIL"
+      SrcTerminal   1
+      DstComponent  "Goto8"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "From2"
+      SrcTerminal   1
+      Points        [1190, 695]
+      DstComponent  "Mux6"
+      DstTerminal   2
+    }
+    Connection {
+      Type          Signal
       SrcComponent  base64 "TMOzZ2ljYSBwYXJhIHRlcgp1bWEgcXVlZGEgZGUgMC41IFBVIA"
 "puYSBwb3TDqm5jaWE="
       SrcTerminal   2
-      Points        [325, 605]
+      DstComponent  "Goto2"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "From8"
+      SrcTerminal   1
+      Points        [665, 520; 665, 510]
+      DstComponent  "Controlador"
+      DstTerminal   2
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "From9"
+      SrcTerminal   1
+      DstComponent  "SIL"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "From10"
+      SrcTerminal   1
+      Points        [1190, 755]
+      DstComponent  "Mux6"
+      DstTerminal   5
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "SIL"
+      SrcTerminal   1
+      DstComponent  "Goto3"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "From11"
+      SrcTerminal   1
+      Points        [1185, 715; 1185, 725]
+      DstComponent  "Mux6"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  base64 "SW52ZXJzb3IgTW9ub2bDoXNpY28KUElM"
+      SrcTerminal   1
+      DstComponent  "Goto"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "From5"
+      SrcTerminal   1
+      DstComponent  "Controlador"
+      DstTerminal   4
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  base64 "SW52ZXJzb3IgTW9ub2bDoXNpY28KUElM"
+      SrcTerminal   3
+      DstComponent  "Goto1"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "From4"
+      SrcTerminal   1
+      Points        [660, 490; 660, 500]
+      DstComponent  "Controlador"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Controlador"
+      SrcTerminal   1
+      DstComponent  "PWM"
+      DstTerminal   5
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "PWM"
+      SrcTerminal   1
+      DstComponent  "Goto12"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "PWM"
+      SrcTerminal   2
+      DstComponent  "Goto13"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "PWM"
+      SrcTerminal   3
+      DstComponent  "Goto14"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "PWM"
+      SrcTerminal   4
+      DstComponent  "Goto15"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Sine Wave1"
+      SrcTerminal   1
+      Points        [665, 120; 665, 185; 550, 185]
       Branch {
-        Points        [325, 510]
-        Branch {
-          DstComponent  "Controlador"
-          DstTerminal   2
-        }
-        Branch {
-          DstComponent  "Mux4"
-          DstTerminal   3
-        }
+        DstComponent  base64 "SW52ZXJzb3IgTW9ub2bDoXNpY28KUElM"
+        DstTerminal   2
       }
       Branch {
-        Points        [325, 670; 520, 670]
-        Branch {
-          DstComponent  "Mux"
-          DstTerminal   2
-        }
-        Branch {
-          Points        [520, 770; 1190, 770]
-          DstComponent  "Mux6"
-          DstTerminal   4
-        }
+        Points        [550, 350]
+        DstComponent  base64 "SW52ZXJzb3IgTW9ub2bDoXNpY28KTUlM"
+        DstTerminal   1
       }
     }
     Connection {
       Type          Signal
-      SrcComponent  "From"
+      SrcComponent  base64 "SW52ZXJzb3IgTW9ub2bDoXNpY28KTUlM"
+      SrcTerminal   2
+      DstComponent  "Goto4"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "From12"
       SrcTerminal   1
-      Points        [410, 1040; 410, 1055]
-      DstComponent  "Mux1"
-      DstTerminal   2
+      DstComponent  "Mux6"
+      DstTerminal   4
     }
   }
 }
