@@ -3,7 +3,7 @@ Plecs {
   Version       "4.9"
   CircuitModel  "DiscStateSpace"
   StartTime     "0.0"
-  TimeSpan      "0.2"
+  TimeSpan      "0.1"
   Timeout       ""
   Solver        "FixedStepDiscrete"
   MaxStep       "1e-3"
@@ -238,7 +238,7 @@ Plecs {
       Name          base64 "TMOzZ2ljYSBwYXJhIHRlcgp1bWEgcXVlZGEgZGUgMC41IFBVIA"
 "puYSBwb3TDqm5jaWE="
       Show          on
-      Position      [180, 640]
+      Position      [185, 685]
       Direction     up
       Flipped       on
       LabelPosition south
@@ -1186,26 +1186,27 @@ Plecs {
       Direction     up
       Flipped       on
       LabelPosition north
-      Location      [0, 26; 1536, 849]
+      Location      [0, 26; 1536, 825]
       State         "AAAA/wAAAAD9AAAAAgAAAAEAAAC0AAAC6fwCAAAAA/sAAAAQAFoAbwBvA"
 "G0AQQByAGUAYQAAAAAA/////wAAADYA////+wAAABQAUwBhAHYAZQBkAFYAaQBlAHcAcwAAAAAA//"
-"///wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAMAAAAukAAABoAP///wAAAAMAAAVWAAAAm/w"
-"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQAAAAAAAAABVYAAABQAP///wAABgAAAAMcAAAA"
+"///wAAAGgA////+wAAAAwAVAByAGEAYwBlAHMAAAAAMAAAAukAAABoAP///wAAAAMAAAYAAAAAm/w"
+"BAAAAAfsAAAAUAEQAYQB0AGEAVwBpAGQAZwBlAHQBAAAAAAAABgAAAABQAP///wAABgAAAAJlAAAA"
 "BAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAOAFQAbwBvAGwAQgBhAHIBAAAAAP////8AAAAAA"
 "AAAAA=="
       SavedViews    "AAAAAgAAAAA="
-      HeaderState   "{\"DefaultSecSize\":0,\"FirstSecSize\":128,\"Labels\":[\""
-"Delta\",\"Max\",\"RMS\"],\"VisualIdxs\":[3,6,9]}"
-      PlotPalettes  "AAAAAQAAAAMAAAABAAAAAwAAAAIB//8AAAAA//8AAAL//y7g5mb//wAAA"
-"AAAAgL//wAA/////wAAAv//AACzM///AAAAAAACAf//qqr//wAAAAAC//9PsLMz//8AAAAAAAMAAA"
-"ACAQAAAAACAAAAAAACAQAAAAADAAAAAgAAAAEAAAABAAAAAgAAAAMAAAABAAAAAgAAAAEAAAABAAA"
-"AAwAAAAIAAAAAAAIBAAAAAAIAAAAAAAMAAAACQBQAAAAAAAA/8AAAAAAAAAAAAAJAHAAAAAAAAD/w"
-"AAAAAAAAAAAAAkAIAAAAAAAAP/AAAAAAAAAAAAADAAAAAgEAAAAAAgEAAAAAAgEA"
+      HeaderState   "{\"DefaultSecSize\":100,\"FirstSecSize\":128,\"Labels\":["
+"\"Delta\",\"Max\",\"RMS\"],\"VisualIdxs\":[3,6,9]}"
+      PlotPalettes  "AAAAAQAAAAQAAAABAAAABAAAAAIB//8AAAAA//8AAAL//y7g5mb//wAAA"
+"AAAAgL//wAA/////wAAAv//AACzM///AAAAAAACAf//AAD//wAAAAAC//9PsLMz//8AAAAAAAEB//"
+"//////f38AAAAAAAQAAAACAQAAAAACAAAAAAACAQAAAAABAQAAAAQAAAACAAAAAwAAAAEAAAACAAA"
+"AAQAAAAEAAAACAAAAAQAAAAEAAAABAAAAAQAAAAQAAAACAQAAAAACAQAAAAACAAAAAAABAQAAAAQA"
+"AAACQBwAAAAAAAA/8AAAAAAAAAAAAAJAFAAAAAAAAD/wAAAAAAAAAAAAAkAUAAAAAAAAP/AAAAAAA"
+"AAAAAABQAAAAAAAAAAAAAAEAAAAAgEAAAAAAgEAAAAAAgEAAAAAAQE="
       Axes          "1"
       TimeRange     "0"
       ScrollingMode "1"
       SingleTimeAxis "1"
-      Open          "0"
+      Open          "1"
       Ts            "-1"
       SampleLimit   "0"
       XAxisLabel    "Tempo (s)"
@@ -1215,7 +1216,7 @@ Plecs {
         AutoScale     1
         MinValue      0
         MaxValue      1
-        Signals       {"PIL", "SIL", "IRef"}
+        Signals       {"PIL", "SIL", "MIL", "IRef"}
         SignalTypes   [ ]
         AxisLabel     "Corrente (A)"
         Untangle      0
@@ -1233,7 +1234,7 @@ Plecs {
           AutoScale     1
           MinValue      0
           MaxValue      1
-          Signals       {"PIL", "SIL", "IRef"}
+          Signals       {"PIL", "SIL", "MIL", "IRef"}
           Untangle      0
           KeepBaseline  off
           BaselineValue 0
@@ -6488,14 +6489,6 @@ Plecs {
     }
     Connection {
       Type          Signal
-      SrcComponent  "Iref"
-      SrcTerminal   1
-      DstComponent  base64 "TMOzZ2ljYSBwYXJhIHRlcgp1bWEgcXVlZGEgZGUgMC41IFBVIA"
-"puYSBwb3TDqm5jaWE="
-      DstTerminal   1
-    }
-    Connection {
-      Type          Signal
       SrcComponent  "From"
       SrcTerminal   1
       DstComponent  "PIL"
@@ -6522,14 +6515,6 @@ Plecs {
       Points        [1190, 695]
       DstComponent  "Mux6"
       DstTerminal   2
-    }
-    Connection {
-      Type          Signal
-      SrcComponent  base64 "TMOzZ2ljYSBwYXJhIHRlcgp1bWEgcXVlZGEgZGUgMC41IFBVIA"
-"puYSBwb3TDqm5jaWE="
-      SrcTerminal   2
-      DstComponent  "Goto2"
-      DstTerminal   1
     }
     Connection {
       Type          Signal
@@ -6661,6 +6646,13 @@ Plecs {
       SrcTerminal   1
       DstComponent  "Mux6"
       DstTerminal   4
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Iref"
+      SrcTerminal   1
+      DstComponent  "Goto2"
+      DstTerminal   1
     }
   }
 }
